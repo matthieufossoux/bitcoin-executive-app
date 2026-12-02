@@ -170,7 +170,6 @@ p("A guided check of your position, range and thesis, on the rhythm you chose.",
 p("Level 4 turns it into a managed position. ${S.trialUsed", "Level 4 turns your rules into a routine. ${S.trialUsed")
 p("Each chapter: a few cards, your numbers, a decision, then a quick check.",
   "Each chapter: a few cards, worked examples, a decision, then a quick check.")
-p("Next: turn the position into a managed system.", "Next: turn your plan into a managed routine.")
 p("${S.own?' and start from the position you entered':''}", "")
 p("a <b>record</b> of what you hold and paid", "a <b>record</b> you keep of what you hold and paid")
 p("a record of what you hold and paid", "a record you keep of what you hold and paid")
