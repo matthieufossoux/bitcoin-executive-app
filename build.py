@@ -27,6 +27,8 @@ p("[4,'Management',r('Position',useBtc()?fmtB(S.btc)+' BTC · ≈ '+eur(+S.cur||
 
 # ---------- Edition ----------
 p("const ED='full';", "const ED='lite';")
+# ---------- Main edition: no edition tag, no switch to the full edition ----------
+p("const edPill=()=>{const t=document.querySelector('#app .top');if(!t||t.querySelector('.edp'))return;", "const edPill=()=>{return;")
 
 # ---------- Core accessors: no amounts, no position, no wealth ----------
 p("const cap=()=>+S.cap||0,pct=()=>S.own&&+S.wealth>0&&+S.cur>0?Math.round(+S.cur/+S.wealth*1000)/10:+S.pct||0;",
