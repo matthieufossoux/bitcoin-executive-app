@@ -167,7 +167,6 @@ p("Levels 1 to 3 built your plan. Level 4 turns it into a managed position, and 
   "Levels 1 to 3 built your plan. Level 4 turns your rules into a routine, and keeping it is ongoing work.")
 p("A guided check of your position, range and thesis, on the rhythm you chose.",
   "A guided check of your range, rules and thesis, on the rhythm you chose.")
-p("Level 4 turns it into a managed position. ${S.trialUsed", "Level 4 turns your rules into a routine. ${S.trialUsed")
 p("Each chapter: a few cards, your numbers, a decision, then a quick check.",
   "Each chapter: a few cards, worked examples, a decision, then a quick check.")
 p("${S.own?' and start from the position you entered':''}", "")
