@@ -1,4 +1,20 @@
 [
-{"date":"2026-12-04","topic":"Quantum security warning (NSA), Bitcoin below $50,000","pic":"technology-quantum","hook":"Quantum computer fear hits Bitcoin"},
-{"date":"2026-12-05","topic":"Bitcoin under $42,000, lowest since Jan 2024, borrowed-money traders forced to sell","pic":"security-hack-crash","hook":"Bitcoin falls under $42,000"}
+ {
+  "date": "2026-12-04",
+  "topic": "Quantum security warning (NSA), Bitcoin below $50,000",
+  "pic": "technology-quantum",
+  "hook": "Quantum computer fear hits Bitcoin"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Bitcoin under $42,000, lowest since Jan 2024, borrowed-money traders forced to sell",
+  "pic": "security-hack-crash",
+  "hook": "Bitcoin falls under $42,000"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Nine Bitcoin developers make post-quantum signatures top priority, proposals by end Jan 2027 (second reel of the day)",
+  "pic": "technology-quantum",
+  "hook": "Developers answer the quantum fear"
+ }
 ]
