@@ -1,0 +1,67 @@
+===== Bitcoin in Plain Words #01 (PW01.mp4) =====
+Self-custody in plain words.
+
+You hold your Bitcoin keys yourself, not a company. The other choice is to let a company hold it for you. Each choice has its own risks.
+
+1. You control your Bitcoin
+2. You are responsible for the backup
+3. No company can freeze it
+
+Which word should we explain next? Tell me in the comments.
+
+Follow for daily Market Intelligence and weekly Bitcoin in Plain Words.
+
+Educational content. Not investment advice.
+
+#bitcoin #btc #bitcoinexplained #bitcoineducation #selfcustody
+
+===== Bitcoin in Plain Words #02 (PW02.mp4) =====
+Recovery phrase in plain words.
+
+12 or 24 words that can restore your wallet on any device. If you lose your device, these words bring your Bitcoin back.
+
+1. It is your master key
+2. Anyone with it can take your Bitcoin
+3. Keep it offline and private
+
+Which word should we explain next? Tell me in the comments.
+
+Follow for daily Market Intelligence and weekly Bitcoin in Plain Words.
+
+Educational content. Not investment advice.
+
+#bitcoin #btc #bitcoinexplained #bitcoineducation #recoveryphrase
+
+===== Bitcoin in Plain Words #03 (PW03.mp4) =====
+Halving in plain words.
+
+About every 4 years, the new Bitcoin made per block is cut in half. It is how Bitcoin gets closer to its 21 million limit.
+
+1. It is written in the rules
+2. New supply slows down over time
+3. The last halving was April 2024
+
+Which word should we explain next? Tell me in the comments.
+
+Follow for daily Market Intelligence and weekly Bitcoin in Plain Words.
+
+Educational content. Not investment advice.
+
+#bitcoin #btc #bitcoinexplained #bitcoineducation #halving
+
+===== Bitcoin in Plain Words #04 (PW04.mp4) =====
+Mining in plain words.
+
+Computers compete to add new blocks and keep the network safe. No bank checks Bitcoin payments. Miners do this work instead.
+
+1. Miners confirm transactions
+2. The winner earns new Bitcoin and fees
+3. It uses a lot of energy
+
+Which word should we explain next? Tell me in the comments.
+
+Follow for daily Market Intelligence and weekly Bitcoin in Plain Words.
+
+Educational content. Not investment advice.
+
+#bitcoin #btc #bitcoinexplained #bitcoineducation #bitcoinmining

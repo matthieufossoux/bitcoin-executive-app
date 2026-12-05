@@ -1,0 +1,15 @@
+Check the address before you send.
+
+Some malware swaps a copied address for the attacker's address. A few seconds of checking can save your Bitcoin.
+
+1. Check the first and last characters
+2. Send a small test first
+3. Payments cannot be reversed
+
+Do you check addresses before sending? Tell me in the comments.
+
+Follow for daily Market Intelligence and weekly Security Check.
+
+Educational content. Not investment advice.
+
+#bitcoin #btc #securitycheck #cryptoscams #cybersecurity
