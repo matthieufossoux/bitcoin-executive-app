@@ -1,4 +1,4 @@
-# Instagram reel standard — Market Intelligence (daily)
+# Instagram reel standard — Market Intelligence (twice a day: 06:00 and 18:00 Paris)
 
 Approved by Matthieu on 5 December 2026. Follow it with discipline: same layout, same timing, same writing rules every day.
 Champion Mindset (2×/week) and Bitcoin Management (2×/week) use the same frame with the series template below.
@@ -52,7 +52,7 @@ Educational content. Not investment advice.
 
 ## Production
 `node kit/render_mi.js brief.json out/YYYY-MM-DD` → `YYYY-MM-DD.mp4`, `_cover.png`, `_beats.png`. The script refuses a hook over 3 lines or text that runs into the footer: shorten the text and render again.
-Daily outputs live on the `reels` branch (last 14 days kept), with `log.json` recording date, topic, picture and hook.
+Outputs live on the `reels` branch (last 14 days kept): morning edition `YYYY-MM-DD.mp4`, evening edition `YYYY-MM-DD-pm.mp4`, each with its `_caption.txt`. `log.json` records date, slot, topic, picture and hook. The evening edition covers news since the morning and never repeats the morning story without a new development.
 
 ## Champion Mindset and Bitcoin Management (series template)
 - Template `kit/series.html`, renderer `node kit/render_series.js item.json out/<ID>`; content in `library/items.json` (CM01–CM09, BM01–BM10), captions in `library/<ID>_caption.txt`. Videos are on the `reels` branch under `library/`.
