@@ -12,7 +12,7 @@ Champion Mindset (2×/week) and Bitcoin Management (2×/week) use the same frame
 
 ## Market Intelligence layout
 - Picture band under the series name: one picture from the app's learning library (`kit/pics/`), chosen by topic, subject on the right, slow zoom.
-- Hook on the dark left side of the picture, with the date above it (posting day, e.g. "SUN 6 DEC 2026"). Max 3 lines.
+- Hook on the dark side of the picture (left by default, right when the subject is on the left; see `kit/pics.json`), with the date above it (posting day, e.g. "SUN 6 DEC 2026"). Max 3 lines.
 - Below the picture: "WHAT HAPPENED" and "WHY IT MATTERS" (bold gold with a gold bar), each followed by its text.
 - Last beat: one question, "Answer in the comments".
 
@@ -56,7 +56,7 @@ Daily outputs live on the `reels` branch (last 14 days kept), with `log.json` re
 
 ## Champion Mindset and Bitcoin Management (series template)
 - Template `kit/series.html`, renderer `node kit/render_series.js item.json out/<ID>`; content in `library/items.json` (CM01–CM09, BM01–BM10), captions in `library/<ID>_caption.txt`. Videos are on the `reels` branch under `library/`.
-- Picture band with episode number "#01" and a two-part hook on the left (white line + gold line). Optional `shift` (px) pushes a busy picture to the right so the hook stays readable.
+- Picture band with episode number "#01" and a two-part hook on the left (white line + gold line). Picture placement is set once per picture in `kit/pics.json` (used by all three series): `side` = where the hook goes (left or right), `off` = how far the picture is shifted, so the B king or main object stays fully visible and the text sits on dark space. When a new picture is added, set its entry and check the cover frame.
 - Timing (12 s): hook 0–2 s · one-sentence idea at 1.8 s · points 1-2-3 at 3.8 s, 5.1 s, 6.4 s · question 9–12 s.
 - Same writing rules as Market Intelligence. Bitcoin Management never covers trading tools or timing: no leverage, futures, stop losses, limit orders, entry prices, cycle phases, "buy fear / sell greed", "stay invested" or performance promises. No brand or product names. It covers holding and managing: custody and backups, records, allocation limits, review routine, rules written in advance, succession, scams.
 - Caption: hook, idea + one plain sentence, the 3 points numbered, question + "Tell me in the comments.", "Follow for daily Market Intelligence and weekly <series>.", disclaimer, exactly 5 hashtags.

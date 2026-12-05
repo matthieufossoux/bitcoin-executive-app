@@ -27,8 +27,7 @@
 "Follow your plan, not emotions",
 "Get 1% better each day"
 ],
-"q": "What can you control this week?",
-"shift": 260
+"q": "What can you control this week?"
 },
 {
 "id": "CM03",
@@ -58,8 +57,7 @@
 "Try, learn, adjust",
 "Start small, improve fast"
 ],
-"q": "What will you put into practice today?",
-"shift": 260
+"q": "What will you put into practice today?"
 },
 {
 "id": "CM05",
@@ -89,8 +87,7 @@
 "Break it into small steps",
 "Win the next step, repeat"
 ],
-"q": "What is your next small step?",
-"shift": 260
+"q": "What is your next small step?"
 },
 {
 "id": "CM07",
@@ -195,8 +192,7 @@
 "Check before you believe",
 "Stick to your plan"
 ],
-"q": "Where do you get your Bitcoin news?",
-"shift": 260
+"q": "Where do you get your Bitcoin news?"
 },
 {
 "id": "BM05",
@@ -211,8 +207,7 @@
 "Use money you won't need soon",
 "Change it by plan, not emotion"
 ],
-"q": "Have you set your maximum share?",
-"shift": 260
+"q": "Have you set your maximum share?"
 },
 {
 "id": "BM06",

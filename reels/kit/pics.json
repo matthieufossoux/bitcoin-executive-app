@@ -1,0 +1,75 @@
+{
+ "_doc": "Layout per picture. side = where the hook text goes ('left' or 'right'). off = horizontal picture offset in px: for side 'left' the picture is right-aligned and off pushes it further right; for side 'right' the picture is left-aligned and a negative off pulls it further left. Goal: the main subject (B king, object) stays fully visible, the text sits on dark empty space.",
+ "allocation": {
+  "side": "left",
+  "off": 260
+ },
+ "bitcoin-general": {
+  "side": "right",
+  "off": -330
+ },
+ "companies": {
+  "side": "left",
+  "off": 0
+ },
+ "custody-keys": {
+  "side": "left",
+  "off": 80
+ },
+ "decision": {
+  "side": "left",
+  "off": 260
+ },
+ "discipline": {
+  "side": "left",
+  "off": 300
+ },
+ "institutions": {
+  "side": "left",
+  "off": 0
+ },
+ "lightning": {
+  "side": "left",
+  "off": 0
+ },
+ "long-term-path": {
+  "side": "right",
+  "off": -60
+ },
+ "mining": {
+  "side": "left",
+  "off": 120
+ },
+ "plan-strategy": {
+  "side": "left",
+  "off": 200
+ },
+ "progress-steps": {
+  "side": "left",
+  "off": 0
+ },
+ "records": {
+  "side": "left",
+  "off": 0
+ },
+ "regulation": {
+  "side": "left",
+  "off": 0
+ },
+ "security-hack-crash": {
+  "side": "left",
+  "off": 0
+ },
+ "strategy-move": {
+  "side": "left",
+  "off": 340
+ },
+ "technology-quantum": {
+  "side": "left",
+  "off": 0
+ },
+ "time-halving": {
+  "side": "right",
+  "off": -360
+ }
+}

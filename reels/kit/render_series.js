@@ -1,7 +1,7 @@
 // Usage: node render_series.js <item.json> <out-basename>
 // item: {"series":"CHAMPION MINDSET"|"BITCOIN MANAGEMENT","num":1,"pic":"<pics name>","hook":"white part","hook2":"gold part","body":"...","points":["..","..",".."],"q":"..."}
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');const {execFileSync}=require('child_process');
-const [,,jf,out]=process.argv;const D=JSON.parse(fs.readFileSync(jf,'utf8'));
+const [,,jf,out]=process.argv;const D0=JSON.parse(fs.readFileSync(jf,'utf8'));const PL=JSON.parse(fs.readFileSync(path.join(__dirname,'pics.json'),'utf8'));const D={...(PL[D0.pic]||{}),...D0};
 for(const k of ['series','num','pic','hook','hook2','body','points','q'])if(!D[k])throw new Error('missing '+k);
 if(!fs.existsSync(path.join(__dirname,'pics',D.pic+'.jpg')))throw new Error('unknown pic '+D.pic);
 (async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']});

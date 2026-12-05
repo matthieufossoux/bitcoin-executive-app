@@ -15,18 +15,21 @@ h1 b{color:var(--g);display:block;font-weight:700}
 .q p{font-weight:700;font-size:62px;line-height:1.15;margin:0}
 .q span{display:block;width:120px;height:3px;background:var(--g);margin:40px auto 0}
 .q small{display:block;margin-top:34px;color:var(--g);font-size:32px;letter-spacing:.06em}
-</style></head><body><div class="pic"><i id="img"></i></div><div class="em"></div><div class="lab" id="lab"></div><div class="rule"></div>
-<div class="hk"><p class="d" id="num"></p><h1 id="hook"></h1></div>
+.pic.r:after{background:linear-gradient(180deg,#000 0%,rgba(0,0,0,0) 14%,rgba(0,0,0,0) 74%,#000 100%),linear-gradient(270deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.75) 42%,rgba(0,0,0,0) 64%)}
+.hk.r{left:auto;right:110px;width:440px}
+</style></head><body><div class="pic" id="pc"><i id="img"></i></div><div class="em"></div><div class="lab" id="lab"></div><div class="rule"></div>
+<div class="hk" id="hkb"><p class="d" id="num"></p><h1 id="hook"></h1></div>
 <div class="box" style="top:1085px" id="bx"><p class="body a" id="body"></p><div id="pts"></div></div>
 <div class="q" id="q"><p id="qt"></p><span></span><small>Answer in the comments</small></div>
 <div class="foot">Educational content. Not investment advice.</div>
 <script>
 const D=JSON.parse(decodeURIComponent(location.hash.slice(1)));
-img.style.backgroundImage=`url(pics/${D.pic}.jpg)`;if(D.shift)img.style.backgroundPosition=`calc(100% + ${D.shift}px) 50%`;lab.textContent=D.series;num.textContent='#'+String(D.num).padStart(2,'0');
+img.style.backgroundImage=`url(pics/${D.pic}.jpg)`;lab.textContent=D.series;num.textContent='#'+String(D.num).padStart(2,'0');
 hook.innerHTML='';hook.append(D.hook);const g=document.createElement('b');g.textContent=D.hook2;hook.append(g);
 body.textContent=D.body;qt.textContent=D.q;
 D.points.forEach((t,i)=>{const r=document.createElement('div');r.className='pt a';r.innerHTML=`<i>${i+1}</i><span></span>`;r.lastChild.textContent=t;pts.append(r)});
 const P=[...document.querySelectorAll('.pt')];
+const off=D.off||0;if(D.side==='right'){pc.classList.add('r');hkb.classList.add('r');img.style.backgroundPosition=`${off}px 50%`;img.style.transformOrigin='25% 50%'}else img.style.backgroundPosition=`calc(100% + ${off}px) 50%`;
 const cl=x=>Math.max(0,Math.min(1,x)),ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 const fade=(t,a,b,c,d)=>ease(cl((t-a)/(b-a)))*(1-ease(cl((t-c)/(d-c))));
 const show=(el,t,s)=>{el.style.opacity=fade(t,s,s+.5,8.6,9.1);el.style.transform=`translateY(${(1-cl((t-s)/.5))*26}px)`};

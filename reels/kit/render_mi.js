@@ -2,7 +2,7 @@
 // brief.json: {"pic":"<name in pics/ without .jpg>","date":"SUN 6 DEC 2026","hook":"...","what":"...","why":"...","q":"..."}
 // Output: <out>.mp4 (12 s, 1080x1920, 30 fps, no audio) and <out>_cover.png, <out>_beats.png
 const {chromium}=require('playwright');const fs=require('fs');const path=require('path');const {execFileSync}=require('child_process');
-const [,,jf,out]=process.argv;const D=JSON.parse(fs.readFileSync(jf,'utf8'));
+const [,,jf,out]=process.argv;const D0=JSON.parse(fs.readFileSync(jf,'utf8'));const PL=JSON.parse(fs.readFileSync(path.join(__dirname,'pics.json'),'utf8'));const D={...(PL[D0.pic]||{}),...D0};
 for(const k of ['pic','date','hook','what','why','q'])if(!D[k])throw new Error('missing '+k);
 if(!fs.existsSync(path.join(__dirname,'pics',D.pic+'.jpg')))throw new Error('unknown pic '+D.pic);
 (async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']});
