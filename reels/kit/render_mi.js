@@ -14,7 +14,7 @@ if(chk.hookLines>3)throw new Error('hook too long: '+chk.hookLines+' lines (max 
 if(chk.bottom>1575)throw new Error('text too long: ends at '+Math.round(chk.bottom)+'px (max 1575)');
 const dir=fs.mkdtempSync('/tmp/mi_');const FPS=30,N=12*FPS;
 for(let i=0;i<N;i++){await p.evaluate(t=>setT(t),i/FPS);await p.screenshot({path:`${dir}/f${String(i).padStart(4,'0')}.jpg`,type:'jpeg',quality:92})}
-const shots=[];for(const t of [0,7,10.5]){await p.evaluate(t=>setT(t),t);const f=`${dir}/s${t}.png`;await p.screenshot({path:f});shots.push(f)}
+const shots=[];for(const t of [0,4,10.5]){await p.evaluate(t=>setT(t),t);const f=`${dir}/s${t}.png`;await p.screenshot({path:f});shots.push(f)}
 fs.copyFileSync(shots[0],out+'_cover.png');await b.close();
 execFileSync('ffmpeg',['-y','-loglevel','error','-framerate',String(FPS),'-i',`${dir}/f%04d.jpg`,'-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-movflags','+faststart',out+'.mp4']);
 execFileSync('python3',['-c',`import sys
