@@ -1,0 +1,3 @@
+# Rendered reel videos and previews live on the reels branch, not on main
+library/*.mp4
+library/*.png
