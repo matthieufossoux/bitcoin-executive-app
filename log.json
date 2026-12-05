@@ -16,5 +16,12 @@
   "topic": "Nine Bitcoin developers make post-quantum signatures top priority, proposals by end Jan 2027 (second reel of the day)",
   "pic": "technology-quantum",
   "hook": "Developers answer the quantum fear"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "pm",
+  "topic": "50 BTC mined in 2009 moved; tracking site labelled it Satoshi, experts say likely another early miner, no proof Satoshi moved coins",
+  "pic": "bitcoin-general",
+  "hook": "Did Satoshi just move his bitcoin?"
  }
 ]
