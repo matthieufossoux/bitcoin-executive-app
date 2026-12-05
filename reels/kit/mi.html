@@ -29,8 +29,8 @@ const off=D.off||0;if(D.side==='right'){pc.classList.add('r');hkb.classList.add(
 const cl=x=>Math.max(0,Math.min(1,x)),ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
 const fade=(t,a,b,c,d)=>ease(cl((t-a)/(b-a)))*(1-ease(cl((t-c)/(d-c))));
 window.setT=t=>{
- img.style.transform=`scale(${1+0.07*t/12})`;
- const a=fade(t,-1,-.5,8.6,9.1),b=fade(t,2.5,3.0,8.6,9.1),c=fade(t,9.1,9.6,11.5,11.95);
+ img.style.transform=`scale(${1+0.075*t/13})`;
+ const a=fade(t,-1,-.5,8.6,9.1),b=fade(t,2.5,3.0,8.6,9.1),c=fade(t,9.1,9.6,12.5,12.95);
  s1.style.opacity=a;s1.style.transform=`translateY(${0}px)`;
  s2.style.opacity=b;s2.style.transform=`translateY(${(1-cl((t-2.5)/.5))*30}px)`;
  q.style.opacity=c;q.style.transform=`translateY(${(1-cl((t-9.1)/.5))*30}px)`;

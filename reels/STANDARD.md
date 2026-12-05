@@ -16,8 +16,8 @@ Champion Mindset (2×/week) and Bitcoin Management (2×/week) use the same frame
 - Below the picture: "WHAT HAPPENED" and "WHY IT MATTERS" (bold gold with a gold bar), each followed by its text.
 - Last beat: one question, "Answer in the comments".
 
-## Timing (12 s, loops)
-Frame 1: hook + "What happened" visible immediately (no empty intro: 75% skip rate on the first two reels with a 2-second hook-only opening) · 2.5 s "Why it matters" appears · 9–12 s question, then back to the hook. No audio in the file: Matthieu adds a trending track in Instagram.
+## Timing (13 s, loops)
+Frame 1: hook + "What happened" visible immediately (no empty intro: 75% skip rate on the first two reels with a 2-second hook-only opening) · 2.5 s "Why it matters" appears · 9–13 s question (4 s to read it), then back to the hook. No audio in the file: Matthieu adds a trending track in Instagram.
 
 ## Writing rules
 - Plain English for non-native speakers and non-experts. Sentences of about 12 words or fewer. Everyday words.
