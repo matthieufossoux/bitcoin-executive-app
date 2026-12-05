@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+.pic{position:absolute;top:380px;left:0;right:0;height:660px;overflow:hidden}
+.pic i{position:absolute;inset:0;background-repeat:no-repeat;background-size:auto 100%;background-position:100% 50%;transform-origin:75% 50%}
+.pic:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#000 0%,rgba(0,0,0,0) 14%,rgba(0,0,0,0) 74%,#000 100%),linear-gradient(90deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 42%,rgba(0,0,0,0) 60%)}
+.hk{position:absolute;left:96px;width:470px;top:510px}
+.d{color:var(--g);font-size:28px;letter-spacing:.08em;margin:0 0 22px;font-weight:500}
+h1{font-weight:700;font-size:62px;line-height:1.1;margin:0;letter-spacing:-.01em;text-shadow:0 4px 30px #000}
+.k{color:var(--g);font-weight:700;font-size:36px;letter-spacing:.14em;margin:0 0 14px;display:flex;align-items:center;gap:18px}
+.k:before{content:'';width:10px;height:36px;background:var(--g);border-radius:2px}
+.t{font-size:37px;line-height:1.38;color:#e9e4da;margin:0 0 44px}
+.sec{opacity:0}
+.q{position:absolute;left:96px;right:120px;top:1150px;opacity:0;text-align:center}
+.q p{font-weight:700;font-size:64px;line-height:1.15;margin:0}
+.q span{display:block;width:120px;height:3px;background:var(--g);margin:40px auto 0}
+.q small{display:block;margin-top:34px;color:var(--g);font-size:32px;letter-spacing:.06em}
+</style></head><body><div class="pic"><i id="img"></i></div><div class="em"></div><div class="lab">MARKET INTELLIGENCE</div><div class="rule"></div>
+<div class="hk"><p class="d" id="date"></p><h1 id="hook"></h1></div>
+<div class="box" style="top:1070px">
+<div class="sec" id="s1"><p class="k">WHAT HAPPENED</p><p class="t" id="w"></p></div>
+<div class="sec" id="s2"><p class="k">WHY IT MATTERS</p><p class="t" id="y"></p></div></div>
+<div class="q" id="q"><p id="qt"></p><span></span><small>Answer in the comments</small></div>
+<div class="foot">Educational content. Not investment advice.</div>
+<script>
+const D=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+img.style.backgroundImage=`url(pics/${D.pic}.jpg)`;date.textContent=D.date;hook.textContent=D.hook;w.textContent=D.what;y.textContent=D.why;qt.textContent=D.q;
+const cl=x=>Math.max(0,Math.min(1,x)),ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const fade=(t,a,b,c,d)=>ease(cl((t-a)/(b-a)))*(1-ease(cl((t-c)/(d-c))));
+window.setT=t=>{
+ img.style.transform=`scale(${1+0.07*t/12})`;
+ const a=fade(t,1.8,2.4,8.6,9.1),b=fade(t,4.8,5.4,8.6,9.1),c=fade(t,9.1,9.6,11.5,11.95);
+ s1.style.opacity=a;s1.style.transform=`translateY(${(1-cl((t-1.8)/.6))*30}px)`;
+ s2.style.opacity=b;s2.style.transform=`translateY(${(1-cl((t-4.8)/.6))*30}px)`;
+ q.style.opacity=c;q.style.transform=`translateY(${(1-cl((t-9.1)/.5))*30}px)`;
+};setT(0);
+</script></body></html>
