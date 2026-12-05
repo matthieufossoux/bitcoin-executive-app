@@ -1,0 +1,15 @@
+Recovery phrase in plain words.
+
+12 or 24 words that can restore your wallet on any device. If you lose your device, these words bring your Bitcoin back.
+
+1. It is your master key
+2. Anyone with it can take your Bitcoin
+3. Keep it offline and private
+
+Which word should we explain next? Tell me in the comments.
+
+Follow for daily Market Intelligence and weekly Bitcoin in Plain Words.
+
+Educational content. Not investment advice.
+
+#bitcoin #btc #bitcoinexplained #bitcoineducation #recoveryphrase

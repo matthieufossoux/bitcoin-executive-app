@@ -283,5 +283,185 @@
 "Keep them offline"
 ],
 "q": "Has anyone ever asked for yours?"
+},
+{
+"id": "MF01",
+"series": "MYTH OR FACT",
+"num": 1,
+"pic": "records",
+"hook": "Bitcoin is anonymous.",
+"hook2": "Myth.",
+"body": "Every Bitcoin transaction is public and stays on the record forever.",
+"points": [
+"Anyone can see every transaction",
+"Exchanges know who you are",
+"Addresses can be linked to you"
+],
+"q": "Did you think Bitcoin was anonymous?"
+},
+{
+"id": "MF02",
+"series": "MYTH OR FACT",
+"num": 2,
+"pic": "bitcoin-general",
+"hook": "You must buy a whole Bitcoin.",
+"hook2": "Myth.",
+"body": "One Bitcoin splits into 100 million small units, called sats.",
+"points": [
+"You can own a small part",
+"1 sat = 0.00000001 Bitcoin",
+"Your plan matters, not the unit"
+],
+"q": "Did you know Bitcoin splits so small?"
+},
+{
+"id": "MF03",
+"series": "MYTH OR FACT",
+"num": 3,
+"pic": "progress-steps",
+"hook": "Only 21 million Bitcoin will ever exist.",
+"hook2": "Fact.",
+"body": "The limit is written in Bitcoin's rules. Over 19 million already exist.",
+"points": [
+"New coins come from mining",
+"New supply halves about every 4 years",
+"Changing the limit needs wide agreement"
+],
+"q": "Did you know the supply is fixed?"
+},
+{
+"id": "MF04",
+"series": "MYTH OR FACT",
+"num": 4,
+"pic": "technology-quantum",
+"hook": "Quantum computers will break Bitcoin tomorrow.",
+"hook2": "Myth, for now.",
+"body": "Officials say there is no immediate threat. Developers are already preparing protection.",
+"points": [
+"Today's computers cannot do it",
+"Upgrades are being prepared",
+"Follow facts, not headlines"
+],
+"q": "What worries you most about quantum?"
+},
+{
+"id": "SC01",
+"series": "SECURITY CHECK",
+"num": 1,
+"pic": "security-hack-crash",
+"hook": "Support messaged you first?",
+"hook2": "It's a scam.",
+"body": "Scammers pretend to be support teams on social media and messaging apps.",
+"points": [
+"Never reply to unasked messages",
+"Contact support only via the official site",
+"Never share codes or recovery words"
+],
+"q": "Have you received a fake support message?"
+},
+{
+"id": "SC02",
+"series": "SECURITY CHECK",
+"num": 2,
+"pic": "custody-keys",
+"hook": "A photo of your recovery words",
+"hook2": "is an open door.",
+"body": "Cloud photos and notes can be hacked, synced or shared by mistake.",
+"points": [
+"Never photograph them",
+"Never store them in the cloud",
+"Keep them offline, on paper or metal"
+],
+"q": "Have you checked your phone photos?"
+},
+{
+"id": "SC03",
+"series": "SECURITY CHECK",
+"num": 3,
+"pic": "lightning",
+"hook": "Check the address",
+"hook2": "before you send.",
+"body": "Some malware swaps a copied address for the attacker's address.",
+"points": [
+"Check the first and last characters",
+"Send a small test first",
+"Payments cannot be reversed"
+],
+"q": "Do you check addresses before sending?"
+},
+{
+"id": "SC04",
+"series": "SECURITY CHECK",
+"num": 4,
+"pic": "regulation",
+"hook": "Someone will double your Bitcoin?",
+"hook2": "It's always a scam.",
+"body": "Fake giveaways promise to send back double. Nobody sends anything back.",
+"points": [
+"No one doubles your Bitcoin",
+"Famous names are often faked",
+"Too good to be true? Walk away"
+],
+"q": "Have you seen a fake giveaway?"
+},
+{
+"id": "PW01",
+"series": "BITCOIN IN PLAIN WORDS",
+"num": 1,
+"pic": "custody-keys",
+"hook": "Self-custody",
+"hook2": "in plain words.",
+"body": "You hold your Bitcoin keys yourself, not a company.",
+"points": [
+"You control your Bitcoin",
+"You are responsible for the backup",
+"No company can freeze it"
+],
+"q": "Which word should we explain next?"
+},
+{
+"id": "PW02",
+"series": "BITCOIN IN PLAIN WORDS",
+"num": 2,
+"pic": "technology-quantum",
+"hook": "Recovery phrase",
+"hook2": "in plain words.",
+"body": "12 or 24 words that can restore your wallet on any device.",
+"points": [
+"It is your master key",
+"Anyone with it can take your Bitcoin",
+"Keep it offline and private"
+],
+"q": "Which word should we explain next?"
+},
+{
+"id": "PW03",
+"series": "BITCOIN IN PLAIN WORDS",
+"num": 3,
+"pic": "time-halving",
+"hook": "Halving",
+"hook2": "in plain words.",
+"body": "About every 4 years, the new Bitcoin made per block is cut in half.",
+"points": [
+"It is written in the rules",
+"New supply slows down over time",
+"The last halving was April 2024"
+],
+"q": "Which word should we explain next?"
+},
+{
+"id": "PW04",
+"series": "BITCOIN IN PLAIN WORDS",
+"num": 4,
+"pic": "mining",
+"hook": "Mining",
+"hook2": "in plain words.",
+"body": "Computers compete to add new blocks and keep the network safe.",
+"points": [
+"Miners confirm transactions",
+"The winner earns new Bitcoin and fees",
+"It uses a lot of energy"
+],
+"q": "Which word should we explain next?"
 }
 ]
