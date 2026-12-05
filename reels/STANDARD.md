@@ -1,7 +1,7 @@
 # Instagram reel standard — Market Intelligence (daily)
 
 Approved by Matthieu on 5 December 2026. Follow it with discipline: same layout, same timing, same writing rules every day.
-The other two series (Champion Mindset 2×/week, Bitcoin Management 2×/week) use the same frame; their templates are not yet approved.
+Champion Mindset (2×/week) and Bitcoin Management (2×/week) use the same frame with the series template below.
 
 ## Brand frame (all series)
 - 1080 × 1920, black background, champagne gold #C8AB73, white text. Fonts: Poppins (text), Lora italic (Mindset quotes only).
@@ -53,3 +53,10 @@ Educational content. Not investment advice.
 ## Production
 `node kit/render_mi.js brief.json out/YYYY-MM-DD` → `YYYY-MM-DD.mp4`, `_cover.png`, `_beats.png`. The script refuses a hook over 3 lines or text that runs into the footer: shorten the text and render again.
 Daily outputs live on the `reels` branch (last 14 days kept), with `log.json` recording date, topic, picture and hook.
+
+## Champion Mindset and Bitcoin Management (series template)
+- Template `kit/series.html`, renderer `node kit/render_series.js item.json out/<ID>`; content in `library/items.json` (CM01–CM09, BM01–BM10), captions in `library/<ID>_caption.txt`. Videos are on the `reels` branch under `library/`.
+- Picture band with episode number "#01" and a two-part hook on the left (white line + gold line). Optional `shift` (px) pushes a busy picture to the right so the hook stays readable.
+- Timing (12 s): hook 0–2 s · one-sentence idea at 1.8 s · points 1-2-3 at 3.8 s, 5.1 s, 6.4 s · question 9–12 s.
+- Same writing rules as Market Intelligence. Bitcoin Management never covers trading tools or timing: no leverage, futures, stop losses, limit orders, entry prices, cycle phases, "buy fear / sell greed", "stay invested" or performance promises. No brand or product names. It covers holding and managing: custody and backups, records, allocation limits, review routine, rules written in advance, succession, scams.
+- Caption: hook, idea + one plain sentence, the 3 points numbered, question + "Tell me in the comments.", "Follow for daily Market Intelligence and weekly <series>.", disclaimer, exactly 5 hashtags.
