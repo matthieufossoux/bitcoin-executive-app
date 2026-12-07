@@ -44,5 +44,12 @@
   "topic": "Reuters (two unnamed sources): NSA weighing rules to limit AI cryptography research; Google, OpenAI, Anthropic paused this work at its request; not final",
   "pic": "regulation",
   "hook": "US spy agency eyes AI code breaking"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "pm",
+  "topic": "Bitcoin Security Consortium (BlackRock, Fidelity Digital Assets, Coinbase, Strategy, ARK, Anchorage, Block, Blockstream, Galaxy) pledges to help fund, review and test developers' post-quantum signature proposals (drafts targeted end Jan 2027); nothing changes yet",
+  "pic": "institutions",
+  "hook": "Big money backs Bitcoin's quantum fix"
  }
 ]
