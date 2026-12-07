@@ -37,5 +37,12 @@
   "topic": "Bitcoin rebounds above $45,000 (about $46,400 at 17:00 Paris) after Anthropic/OpenAI say AI-found cryptography flaws are no immediate threat; statement does not mention Bitcoin",
   "pic": "discipline",
   "hook": "Bitcoin climbs back above $45,000"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "am",
+  "topic": "Reuters (two unnamed sources): NSA weighing rules to limit AI cryptography research; Google, OpenAI, Anthropic paused this work at its request; not final",
+  "pic": "regulation",
+  "hook": "US spy agency eyes AI code breaking"
  }
 ]
