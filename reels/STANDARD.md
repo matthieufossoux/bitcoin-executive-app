@@ -33,6 +33,7 @@ institutions · companies · regulation · mining · lightning · technology-qua
 Avoid using the same picture two days in a row.
 
 ## Caption template (exactly 5 hashtags)
+The "Follow for more:" block is the same on every caption of every series (set by Matthieu on 7 December 2026).
 ```
 <Hook as first line>
 
@@ -42,7 +43,13 @@ Avoid using the same picture two days in a row.
 
 <Question>? Tell me in the comments.
 
-Follow for daily Market Intelligence.
+Follow for more:
+Market Intelligence - daily
+Champion Mindset - Mondays
+Bitcoin Management - Tuesdays
+Myth or Fact - Wednesdays
+Security Check - Thursdays
+Bitcoin in plain words - Fridays.
 
 Sources: <outlet 1>, <outlet 2>.
 Educational content. Not investment advice.
@@ -59,7 +66,7 @@ Outputs live on the `reels` branch (last 14 days kept): morning edition `YYYY-MM
 - Picture band with episode number "#01" and a two-part hook on the left (white line + gold line). Picture placement is set once per picture in `kit/pics.json` (used by all three series): `side` = where the hook goes (left or right), `off` = how far the picture is shifted, so the B king or main object stays fully visible and the text sits on dark space. When a new picture is added, set its entry and check the cover frame.
 - Timing (12 s): hook 0–2 s · one-sentence idea at 1.8 s · points 1-2-3 at 3.8 s, 5.1 s, 6.4 s · question 9–12 s.
 - Same writing rules as Market Intelligence. Bitcoin Management never covers trading tools or timing: no leverage, futures, stop losses, limit orders, entry prices, cycle phases, "buy fear / sell greed", "stay invested" or performance promises. No brand or product names. It covers holding and managing: custody and backups, records, allocation limits, review routine, rules written in advance, succession, scams.
-- Caption: hook, idea + one plain sentence, the 3 points numbered, question + "Tell me in the comments.", "Follow for daily Market Intelligence and weekly <series>.", disclaimer, exactly 5 hashtags.
+- Caption: hook, idea + one plain sentence, the 3 points numbered, question + "Tell me in the comments.", the same "Follow for more:" block as Market Intelligence (6 lines, word for word), disclaimer, exactly 5 hashtags.
 
 ## Weekly series plan (from December 2026)
 Mon Champion Mindset · Tue Bitcoin Management · Wed Myth or Fact · Thu Security Check · Fri Bitcoin in Plain Words (all ~12:30), plus Market Intelligence at 06:00 and 18:00 every day. CBO Decision (weekend) waits for the app launch.
