@@ -14,7 +14,7 @@
  },
  "custody-keys": {
   "side": "left",
-  "off": 80
+  "off": 200
  },
  "decision": {
   "side": "left",
@@ -26,7 +26,7 @@
  },
  "institutions": {
   "side": "left",
-  "off": 0
+  "off": 120
  },
  "lightning": {
   "side": "left",

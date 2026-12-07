@@ -1,467 +1,467 @@
 [
-{
-"id": "CM01",
-"series": "CHAMPION MINDSET",
-"num": 1,
-"pic": "discipline",
-"hook": "Champions don't wait for motivation.",
-"hook2": "They build discipline.",
-"body": "Motivation comes and goes. Discipline gets results.",
-"points": [
-"Focus on what matters",
-"Show up every day",
-"Small choices add up"
-],
-"q": "What habit do you keep every day?"
-},
-{
-"id": "CM02",
-"series": "CHAMPION MINDSET",
-"num": 2,
-"pic": "strategy-move",
-"hook": "Champions focus on the process,",
-"hook2": "not the outcome.",
-"body": "You can't control the market. You can control your actions.",
-"points": [
-"Focus on what you control",
-"Follow your plan, not emotions",
-"Get 1% better each day"
-],
-"q": "What can you control this week?"
-},
-{
-"id": "CM03",
-"series": "CHAMPION MINDSET",
-"num": 3,
-"pic": "plan-strategy",
-"hook": "Champions keep learning.",
-"hook2": "Learning is a superpower.",
-"body": "Understanding builds conviction. Conviction keeps you calm.",
-"points": [
-"Learn a little every day",
-"Build your own view",
-"Turn knowledge into action"
-],
-"q": "What did you learn this week?"
-},
-{
-"id": "CM04",
-"series": "CHAMPION MINDSET",
-"num": 4,
-"pic": "decision",
-"hook": "Knowing is good.",
-"hook2": "Doing is better.",
-"body": "Knowledge helps. But nothing beats doing the work.",
-"points": [
-"Turn ideas into action",
-"Try, learn, adjust",
-"Start small, improve fast"
-],
-"q": "What will you put into practice today?"
-},
-{
-"id": "CM05",
-"series": "CHAMPION MINDSET",
-"num": 5,
-"pic": "long-term-path",
-"hook": "Champions don't improvise.",
-"hook2": "They plan their moves.",
-"body": "Ambition without a plan is just noise. A plan turns ideas into action.",
-"points": [
-"Set the direction",
-"Plan the week, own the day",
-"Review, adjust, move on"
-],
-"q": "Do you plan your week?"
-},
-{
-"id": "CM06",
-"series": "CHAMPION MINDSET",
-"num": 6,
-"pic": "allocation",
-"hook": "Keep the big goal in mind.",
-"hook2": "Build it piece by piece.",
-"body": "Big goals can feel impossible. Small wins create momentum.",
-"points": [
-"Keep the end goal visible",
-"Break it into small steps",
-"Win the next step, repeat"
-],
-"q": "What is your next small step?"
-},
-{
-"id": "CM07",
-"series": "CHAMPION MINDSET",
-"num": 7,
-"pic": "time-halving",
-"hook": "Champions think long term.",
-"hook2": "They act today.",
-"body": "Short-term noise distracts you. A long-term vision gives you freedom.",
-"points": [
-"Know your north star",
-"Act a little every day",
-"Judge progress in years"
-],
-"q": "Where do you want to be in 10 years?"
-},
-{
-"id": "CM08",
-"series": "CHAMPION MINDSET",
-"num": 8,
-"pic": "progress-steps",
-"hook": "The best plan is worth nothing",
-"hook2": "without action.",
-"body": "Ideas don't create results. Action does.",
-"points": [
-"Decide and commit",
-"Act consistently",
-"Review and adjust"
-],
-"q": "What decision are you putting off?"
-},
-{
-"id": "CM09",
-"series": "CHAMPION MINDSET",
-"num": 9,
-"pic": "bitcoin-general",
-"hook": "Discipline today.",
-"hook2": "Freedom tomorrow.",
-"body": "Discipline means doing the right thing, even when you don't feel like it.",
-"points": [
-"Master your day",
-"Remove distractions",
-"Choose later over now"
-],
-"q": "What distraction will you cut this week?"
-},
-{
-"id": "BM01",
-"series": "BITCOIN MANAGEMENT",
-"num": 1,
-"pic": "custody-keys",
-"hook": "Not your keys,",
-"hook2": "not your Bitcoin.",
-"body": "Whoever holds the keys controls the Bitcoin. Know who holds yours.",
-"points": [
-"Know where your Bitcoin is",
-"Keep your backup safe",
-"Have a recovery plan"
-],
-"q": "Do you know who holds your keys?"
-},
-{
-"id": "BM02",
-"series": "BITCOIN MANAGEMENT",
-"num": 2,
-"pic": "plan-strategy",
-"hook": "Think long term.",
-"hook2": "Manage short term.",
-"body": "A good strategy needs small, regular actions.",
-"points": [
-"Set clear long-term goals",
-"Take steps that fit your plan",
-"Review on fixed dates"
-],
-"q": "When did you last review your plan?"
-},
-{
-"id": "BM03",
-"series": "BITCOIN MANAGEMENT",
-"num": 3,
-"pic": "records",
-"hook": "If it's not written down,",
-"hook2": "it didn't happen.",
-"body": "Taxes and family need records. Memory is not a record.",
-"points": [
-"Note every purchase and sale",
-"Keep date, amount and price",
-"Store records in a safe place"
-],
-"q": "Could you list all your purchases today?"
-},
-{
-"id": "BM04",
-"series": "BITCOIN MANAGEMENT",
-"num": 4,
-"pic": "decision",
-"hook": "Ignore the noise.",
-"hook2": "Check the source.",
-"body": "Opinions are everywhere. Facts are rarer.",
-"points": [
-"Ignore headlines that shout",
-"Check before you believe",
-"Stick to your plan"
-],
-"q": "Where do you get your Bitcoin news?"
-},
-{
-"id": "BM05",
-"series": "BITCOIN MANAGEMENT",
-"num": 5,
-"pic": "allocation",
-"hook": "Decide how much",
-"hook2": "before you decide when.",
-"body": "Belief decides what you own. Risk decides how much.",
-"points": [
-"Set a maximum share of wealth",
-"Use money you won't need soon",
-"Change it by plan, not emotion"
-],
-"q": "Have you set your maximum share?"
-},
-{
-"id": "BM06",
-"series": "BITCOIN MANAGEMENT",
-"num": 6,
-"pic": "long-term-path",
-"hook": "If you were gone tomorrow,",
-"hook2": "could your family find it?",
-"body": "Bitcoin can be lost forever if nobody knows how to access it.",
-"points": [
-"Write down what you own",
-"Explain where and how",
-"Choose who can access it"
-],
-"q": "Does your family know what you own?"
-},
-{
-"id": "BM07",
-"series": "BITCOIN MANAGEMENT",
-"num": 7,
-"pic": "time-halving",
-"hook": "Think in years,",
-"hook2": "not in days.",
-"body": "Daily prices are noise. Your plan should look years ahead.",
-"points": [
-"Set your time horizon",
-"Check on fixed dates only",
-"Don't let one day change it"
-],
-"q": "What is your time horizon?"
-},
-{
-"id": "BM08",
-"series": "BITCOIN MANAGEMENT",
-"num": 8,
-"pic": "security-hack-crash",
-"hook": "Big falls are normal.",
-"hook2": "Plan for them.",
-"body": "Bitcoin has fallen more than 70% several times in its history.",
-"points": [
-"Expect deep falls",
-"Decide now what you will do",
-"Never be forced to sell"
-],
-"q": "Have you written what you'll do in a big fall?"
-},
-{
-"id": "BM09",
-"series": "BITCOIN MANAGEMENT",
-"num": 9,
-"pic": "discipline",
-"hook": "Emotions are loud.",
-"hook2": "Rules are calm.",
-"body": "Fear and greed change every day. Rules written when calm don't.",
-"points": [
-"Write your rules when calm",
-"Follow them when it's noisy",
-"Review them once a year"
-],
-"q": "Are your rules written down?"
-},
-{
-"id": "BM10",
-"series": "BITCOIN MANAGEMENT",
-"num": 10,
-"pic": "technology-quantum",
-"hook": "Nobody honest will ask",
-"hook2": "for your recovery words.",
-"body": "Your recovery words are your Bitcoin. Anyone who has them can take it.",
-"points": [
-"Never type them on a website",
-"Never share them, even with 'support'",
-"Keep them offline"
-],
-"q": "Has anyone ever asked for yours?"
-},
-{
-"id": "MF01",
-"series": "MYTH OR FACT",
-"num": 1,
-"pic": "records",
-"hook": "Bitcoin is anonymous.",
-"hook2": "Myth.",
-"body": "Every Bitcoin transaction is public and stays on the record forever.",
-"points": [
-"Anyone can see every transaction",
-"Exchanges know who you are",
-"Addresses can be linked to you"
-],
-"q": "Did you think Bitcoin was anonymous?"
-},
-{
-"id": "MF02",
-"series": "MYTH OR FACT",
-"num": 2,
-"pic": "bitcoin-general",
-"hook": "You must buy a whole Bitcoin.",
-"hook2": "Myth.",
-"body": "One Bitcoin splits into 100 million small units, called sats.",
-"points": [
-"You can own a small part",
-"1 sat = 0.00000001 Bitcoin",
-"Your plan matters, not the unit"
-],
-"q": "Did you know Bitcoin splits so small?"
-},
-{
-"id": "MF03",
-"series": "MYTH OR FACT",
-"num": 3,
-"pic": "progress-steps",
-"hook": "Only 21 million Bitcoin will ever exist.",
-"hook2": "Fact.",
-"body": "The limit is written in Bitcoin's rules. Over 19 million already exist.",
-"points": [
-"New coins come from mining",
-"New supply halves about every 4 years",
-"Changing the limit needs wide agreement"
-],
-"q": "Did you know the supply is fixed?"
-},
-{
-"id": "MF04",
-"series": "MYTH OR FACT",
-"num": 4,
-"pic": "technology-quantum",
-"hook": "Quantum computers will break Bitcoin tomorrow.",
-"hook2": "Myth, for now.",
-"body": "Officials say there is no immediate threat. Developers are already preparing protection.",
-"points": [
-"Today's computers cannot do it",
-"Upgrades are being prepared",
-"Follow facts, not headlines"
-],
-"q": "What worries you most about quantum?"
-},
-{
-"id": "SC01",
-"series": "SECURITY CHECK",
-"num": 1,
-"pic": "security-hack-crash",
-"hook": "Support messaged you first?",
-"hook2": "It's a scam.",
-"body": "Scammers pretend to be support teams on social media and messaging apps.",
-"points": [
-"Never reply to unasked messages",
-"Contact support only via the official site",
-"Never share codes or recovery words"
-],
-"q": "Have you received a fake support message?"
-},
-{
-"id": "SC02",
-"series": "SECURITY CHECK",
-"num": 2,
-"pic": "custody-keys",
-"hook": "A photo of your recovery words",
-"hook2": "is an open door.",
-"body": "Cloud photos and notes can be hacked, synced or shared by mistake.",
-"points": [
-"Never photograph them",
-"Never store them in the cloud",
-"Keep them offline, on paper or metal"
-],
-"q": "Have you checked your phone photos?"
-},
-{
-"id": "SC03",
-"series": "SECURITY CHECK",
-"num": 3,
-"pic": "lightning",
-"hook": "Check the address",
-"hook2": "before you send.",
-"body": "Some malware swaps a copied address for the attacker's address.",
-"points": [
-"Check the first and last characters",
-"Send a small test first",
-"Payments cannot be reversed"
-],
-"q": "Do you check addresses before sending?"
-},
-{
-"id": "SC04",
-"series": "SECURITY CHECK",
-"num": 4,
-"pic": "regulation",
-"hook": "Someone will double your Bitcoin?",
-"hook2": "It's always a scam.",
-"body": "Fake giveaways promise to send back double. Nobody sends anything back.",
-"points": [
-"No one doubles your Bitcoin",
-"Famous names are often faked",
-"Too good to be true? Walk away"
-],
-"q": "Have you seen a fake giveaway?"
-},
-{
-"id": "PW01",
-"series": "BITCOIN IN PLAIN WORDS",
-"num": 1,
-"pic": "custody-keys",
-"hook": "Self-custody",
-"hook2": "in plain words.",
-"body": "You hold your Bitcoin keys yourself, not a company.",
-"points": [
-"You control your Bitcoin",
-"You are responsible for the backup",
-"No company can freeze it"
-],
-"q": "Which word should we explain next?"
-},
-{
-"id": "PW02",
-"series": "BITCOIN IN PLAIN WORDS",
-"num": 2,
-"pic": "technology-quantum",
-"hook": "Recovery phrase",
-"hook2": "in plain words.",
-"body": "12 or 24 words that can restore your wallet on any device.",
-"points": [
-"It is your master key",
-"Anyone with it can take your Bitcoin",
-"Keep it offline and private"
-],
-"q": "Which word should we explain next?"
-},
-{
-"id": "PW03",
-"series": "BITCOIN IN PLAIN WORDS",
-"num": 3,
-"pic": "time-halving",
-"hook": "Halving",
-"hook2": "in plain words.",
-"body": "About every 4 years, the new Bitcoin made per block is cut in half.",
-"points": [
-"It is written in the rules",
-"New supply slows down over time",
-"The last halving was April 2024"
-],
-"q": "Which word should we explain next?"
-},
-{
-"id": "PW04",
-"series": "BITCOIN IN PLAIN WORDS",
-"num": 4,
-"pic": "mining",
-"hook": "Mining",
-"hook2": "in plain words.",
-"body": "Computers compete to add new blocks and keep the network safe.",
-"points": [
-"Miners confirm transactions",
-"The winner earns new Bitcoin and fees",
-"It uses a lot of energy"
-],
-"q": "Which word should we explain next?"
-}
+ {
+  "id": "CM01",
+  "series": "CHAMPION MINDSET",
+  "num": 1,
+  "pic": "discipline",
+  "hook": "Champions don't wait for motivation.",
+  "hook2": "They build discipline.",
+  "body": "Motivation comes and goes. Discipline gets results.",
+  "points": [
+   "Focus on what matters",
+   "Show up every day",
+   "Small choices add up"
+  ],
+  "q": "What habit do you keep every day?"
+ },
+ {
+  "id": "CM02",
+  "series": "CHAMPION MINDSET",
+  "num": 2,
+  "pic": "strategy-move",
+  "hook": "Champions focus on the process,",
+  "hook2": "not the outcome.",
+  "body": "You can't control the market. You can control your actions.",
+  "points": [
+   "Focus on what you control",
+   "Follow your plan, not emotions",
+   "Get 1% better each day"
+  ],
+  "q": "What can you control this week?"
+ },
+ {
+  "id": "CM03",
+  "series": "CHAMPION MINDSET",
+  "num": 3,
+  "pic": "plan-strategy",
+  "hook": "Champions keep learning.",
+  "hook2": "Learning is a superpower.",
+  "body": "Understanding builds conviction. Conviction keeps you calm.",
+  "points": [
+   "Learn a little every day",
+   "Build your own view",
+   "Turn knowledge into action"
+  ],
+  "q": "What did you learn this week?"
+ },
+ {
+  "id": "CM04",
+  "series": "CHAMPION MINDSET",
+  "num": 4,
+  "pic": "decision",
+  "hook": "Knowing is good.",
+  "hook2": "Doing is better.",
+  "body": "Knowledge helps. But nothing beats doing the work.",
+  "points": [
+   "Turn ideas into action",
+   "Try, learn, adjust",
+   "Start small, improve fast"
+  ],
+  "q": "What will you put into practice today?"
+ },
+ {
+  "id": "CM05",
+  "series": "CHAMPION MINDSET",
+  "num": 5,
+  "pic": "long-term-path",
+  "hook": "Champions don't improvise.",
+  "hook2": "They plan their moves.",
+  "body": "Ambition without a plan is just noise. A plan turns ideas into action.",
+  "points": [
+   "Set the direction",
+   "Plan the week, own the day",
+   "Review, adjust, move on"
+  ],
+  "q": "Do you plan your week?"
+ },
+ {
+  "id": "CM06",
+  "series": "CHAMPION MINDSET",
+  "num": 6,
+  "pic": "allocation",
+  "hook": "Keep the big goal in mind.",
+  "hook2": "Build it piece by piece.",
+  "body": "Big goals can feel impossible. Small wins create momentum.",
+  "points": [
+   "Keep the end goal visible",
+   "Break it into small steps",
+   "Win the next step, repeat"
+  ],
+  "q": "What is your next small step?"
+ },
+ {
+  "id": "CM07",
+  "series": "CHAMPION MINDSET",
+  "num": 7,
+  "pic": "time-halving",
+  "hook": "Champions think long term.",
+  "hook2": "They act today.",
+  "body": "Short-term noise distracts you. A long-term vision gives you freedom.",
+  "points": [
+   "Know your north star",
+   "Act a little every day",
+   "Judge progress in years"
+  ],
+  "q": "Where do you want to be in 10 years?"
+ },
+ {
+  "id": "CM08",
+  "series": "CHAMPION MINDSET",
+  "num": 8,
+  "pic": "progress-steps",
+  "hook": "The best plan is worth nothing",
+  "hook2": "without action.",
+  "body": "Ideas don't create results. Action does.",
+  "points": [
+   "Decide and commit",
+   "Act consistently",
+   "Review and adjust"
+  ],
+  "q": "What decision are you putting off?"
+ },
+ {
+  "id": "CM09",
+  "series": "CHAMPION MINDSET",
+  "num": 9,
+  "pic": "bitcoin-general",
+  "hook": "Discipline today.",
+  "hook2": "Freedom tomorrow.",
+  "body": "Discipline means doing the right thing, even when you don't feel like it.",
+  "points": [
+   "Master your day",
+   "Remove distractions",
+   "Choose later over now"
+  ],
+  "q": "What distraction will you cut this week?"
+ },
+ {
+  "id": "BM01",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 1,
+  "pic": "custody-keys",
+  "hook": "Exchanges can freeze withdrawals.",
+  "hook2": "Who holds your keys?",
+  "body": "Whoever holds the keys controls the Bitcoin. Know who holds yours.",
+  "points": [
+   "Know where your Bitcoin is",
+   "Keep your backup safe",
+   "Have a recovery plan"
+  ],
+  "q": "Do you know who holds your keys?"
+ },
+ {
+  "id": "BM02",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 2,
+  "pic": "plan-strategy",
+  "hook": "Think long term.",
+  "hook2": "Manage short term.",
+  "body": "A good strategy needs small, regular actions.",
+  "points": [
+   "Set clear long-term goals",
+   "Take steps that fit your plan",
+   "Review on fixed dates"
+  ],
+  "q": "When did you last review your plan?"
+ },
+ {
+  "id": "BM03",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 3,
+  "pic": "records",
+  "hook": "If it's not written down,",
+  "hook2": "it didn't happen.",
+  "body": "Taxes and family need records. Memory is not a record.",
+  "points": [
+   "Note every purchase and sale",
+   "Keep date, amount and price",
+   "Store records in a safe place"
+  ],
+  "q": "Could you list all your purchases today?"
+ },
+ {
+  "id": "BM04",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 4,
+  "pic": "decision",
+  "hook": "Ignore the noise.",
+  "hook2": "Check the source.",
+  "body": "Opinions are everywhere. Facts are rarer.",
+  "points": [
+   "Ignore headlines that shout",
+   "Check before you believe",
+   "Stick to your plan"
+  ],
+  "q": "Where do you get your Bitcoin news?"
+ },
+ {
+  "id": "BM05",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 5,
+  "pic": "allocation",
+  "hook": "Decide how much",
+  "hook2": "before you decide when.",
+  "body": "Belief decides what you own. Risk decides how much.",
+  "points": [
+   "Set a maximum share of wealth",
+   "Use money you won't need soon",
+   "Change it by plan, not emotion"
+  ],
+  "q": "Have you set your maximum share?"
+ },
+ {
+  "id": "BM06",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 6,
+  "pic": "long-term-path",
+  "hook": "If you were gone tomorrow,",
+  "hook2": "could your family find it?",
+  "body": "Bitcoin can be lost forever if nobody knows how to access it.",
+  "points": [
+   "Write down what you own",
+   "Explain where and how",
+   "Choose who can access it"
+  ],
+  "q": "Does your family know what you own?"
+ },
+ {
+  "id": "BM07",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 7,
+  "pic": "time-halving",
+  "hook": "Think in years,",
+  "hook2": "not in days.",
+  "body": "Daily prices are noise. Your plan should look years ahead.",
+  "points": [
+   "Set your time horizon",
+   "Check on fixed dates only",
+   "Don't let one day change it"
+  ],
+  "q": "What is your time horizon?"
+ },
+ {
+  "id": "BM08",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 8,
+  "pic": "security-hack-crash",
+  "hook": "Big falls are normal.",
+  "hook2": "Plan for them.",
+  "body": "Bitcoin has fallen more than 70% several times in its history.",
+  "points": [
+   "Expect deep falls",
+   "Decide now what you will do",
+   "Never be forced to sell"
+  ],
+  "q": "Have you written what you'll do in a big fall?"
+ },
+ {
+  "id": "BM09",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 9,
+  "pic": "discipline",
+  "hook": "Emotions are loud.",
+  "hook2": "Rules are calm.",
+  "body": "Fear and greed change every day. Rules written when calm don't.",
+  "points": [
+   "Write your rules when calm",
+   "Follow them when it's noisy",
+   "Review them once a year"
+  ],
+  "q": "Are your rules written down?"
+ },
+ {
+  "id": "BM10",
+  "series": "BITCOIN MANAGEMENT",
+  "num": 10,
+  "pic": "technology-quantum",
+  "hook": "Nobody honest will ask",
+  "hook2": "for your recovery words.",
+  "body": "Your recovery words are your Bitcoin. Anyone who has them can take it.",
+  "points": [
+   "Never type them on a website",
+   "Never share them, even with 'support'",
+   "Keep them offline"
+  ],
+  "q": "Has anyone ever asked for yours?"
+ },
+ {
+  "id": "MF01",
+  "series": "MYTH OR FACT",
+  "num": 1,
+  "pic": "records",
+  "hook": "Bitcoin is anonymous.",
+  "hook2": "Myth.",
+  "body": "Every Bitcoin transaction is public and stays on the record forever.",
+  "points": [
+   "Anyone can see every transaction",
+   "Exchanges know who you are",
+   "Addresses can be linked to you"
+  ],
+  "q": "Did you think Bitcoin was anonymous?"
+ },
+ {
+  "id": "MF02",
+  "series": "MYTH OR FACT",
+  "num": 2,
+  "pic": "bitcoin-general",
+  "hook": "You must buy a whole Bitcoin.",
+  "hook2": "Myth.",
+  "body": "One Bitcoin splits into 100 million small units, called sats.",
+  "points": [
+   "You can own a small part",
+   "1 sat = 0.00000001 Bitcoin",
+   "Your plan matters, not the unit"
+  ],
+  "q": "Did you know Bitcoin splits so small?"
+ },
+ {
+  "id": "MF03",
+  "series": "MYTH OR FACT",
+  "num": 3,
+  "pic": "progress-steps",
+  "hook": "Only 21 million Bitcoin will ever exist.",
+  "hook2": "Fact.",
+  "body": "The limit is written in Bitcoin's rules. Over 19 million already exist.",
+  "points": [
+   "New coins come from mining",
+   "New supply halves about every 4 years",
+   "Changing the limit needs wide agreement"
+  ],
+  "q": "Did you know the supply is fixed?"
+ },
+ {
+  "id": "MF04",
+  "series": "MYTH OR FACT",
+  "num": 4,
+  "pic": "technology-quantum",
+  "hook": "Quantum computers will break Bitcoin tomorrow.",
+  "hook2": "Myth, for now.",
+  "body": "Officials say there is no immediate threat. Developers are already preparing protection.",
+  "points": [
+   "Today's computers cannot do it",
+   "Upgrades are being prepared",
+   "Follow facts, not headlines"
+  ],
+  "q": "What worries you most about quantum?"
+ },
+ {
+  "id": "SC01",
+  "series": "SECURITY CHECK",
+  "num": 1,
+  "pic": "security-hack-crash",
+  "hook": "Support messaged you first?",
+  "hook2": "It's a scam.",
+  "body": "Scammers pretend to be support teams on social media and messaging apps.",
+  "points": [
+   "Never reply to unasked messages",
+   "Contact support only via the official site",
+   "Never share codes or recovery words"
+  ],
+  "q": "Have you received a fake support message?"
+ },
+ {
+  "id": "SC02",
+  "series": "SECURITY CHECK",
+  "num": 2,
+  "pic": "custody-keys",
+  "hook": "A photo of your recovery words",
+  "hook2": "is an open door.",
+  "body": "Cloud photos and notes can be hacked, synced or shared by mistake.",
+  "points": [
+   "Never photograph them",
+   "Never store them in the cloud",
+   "Keep them offline, on paper or metal"
+  ],
+  "q": "Have you checked your phone photos?"
+ },
+ {
+  "id": "SC03",
+  "series": "SECURITY CHECK",
+  "num": 3,
+  "pic": "lightning",
+  "hook": "Check the address",
+  "hook2": "before you send.",
+  "body": "Some malware swaps a copied address for the attacker's address.",
+  "points": [
+   "Check the first and last characters",
+   "Send a small test first",
+   "Payments cannot be reversed"
+  ],
+  "q": "Do you check addresses before sending?"
+ },
+ {
+  "id": "SC04",
+  "series": "SECURITY CHECK",
+  "num": 4,
+  "pic": "regulation",
+  "hook": "Someone will double your Bitcoin?",
+  "hook2": "It's always a scam.",
+  "body": "Fake giveaways promise to send back double. Nobody sends anything back.",
+  "points": [
+   "No one doubles your Bitcoin",
+   "Famous names are often faked",
+   "Too good to be true? Walk away"
+  ],
+  "q": "Have you seen a fake giveaway?"
+ },
+ {
+  "id": "PW01",
+  "series": "BITCOIN IN PLAIN WORDS",
+  "num": 1,
+  "pic": "custody-keys",
+  "hook": "Self-custody",
+  "hook2": "in plain words.",
+  "body": "You hold your Bitcoin keys yourself, not a company.",
+  "points": [
+   "You control your Bitcoin",
+   "You are responsible for the backup",
+   "No company can freeze it"
+  ],
+  "q": "Which word should we explain next?"
+ },
+ {
+  "id": "PW02",
+  "series": "BITCOIN IN PLAIN WORDS",
+  "num": 2,
+  "pic": "technology-quantum",
+  "hook": "Recovery phrase",
+  "hook2": "in plain words.",
+  "body": "12 or 24 words that can restore your wallet on any device.",
+  "points": [
+   "It is your master key",
+   "Anyone with it can take your Bitcoin",
+   "Keep it offline and private"
+  ],
+  "q": "Which word should we explain next?"
+ },
+ {
+  "id": "PW03",
+  "series": "BITCOIN IN PLAIN WORDS",
+  "num": 3,
+  "pic": "time-halving",
+  "hook": "Halving",
+  "hook2": "in plain words.",
+  "body": "About every 4 years, the new Bitcoin made per block is cut in half.",
+  "points": [
+   "It is written in the rules",
+   "New supply slows down over time",
+   "The last halving was April 2024"
+  ],
+  "q": "Which word should we explain next?"
+ },
+ {
+  "id": "PW04",
+  "series": "BITCOIN IN PLAIN WORDS",
+  "num": 4,
+  "pic": "mining",
+  "hook": "Mining",
+  "hook2": "in plain words.",
+  "body": "Computers compete to add new blocks and keep the network safe.",
+  "points": [
+   "Miners confirm transactions",
+   "The winner earns new Bitcoin and fees",
+   "It uses a lot of energy"
+  ],
+  "q": "Which word should we explain next?"
+ }
 ]

@@ -6,7 +6,7 @@ Champion Mindset (2×/week) and Bitcoin Management (2×/week) use the same frame
 ## Brand frame (all series)
 - 1080 × 1920, black background, champagne gold #C8AB73, white text. Fonts: Poppins (text), Lora italic (Mindset quotes only).
 - Top centre: the B-king emblem with its own gold ring only (no extra ring). No "Kingfoundry" or other name on the reel for now.
-- Series name under the emblem in bold spaced gold capitals with a soft glow, short gold line below.
+- Series name under the emblem in bold spaced gold capitals (60 px) with a soft glow, short gold line below. Hook in bold 72 px (set by Matthieu on 8 December 2026, all series).
 - Footer, same place every time: "Educational content. Not investment advice."
 - No text in the zones Instagram covers (top ~200 px, right column above the caption, bottom ~380 px).
 
@@ -64,7 +64,7 @@ Outputs live on the `reels` branch (last 14 days kept): morning edition `YYYY-MM
 ## Champion Mindset and Bitcoin Management (series template)
 - Template `kit/series.html`, renderer `node kit/render_series.js item.json out/<ID>`; content in `library/items.json` (CM01–CM09, BM01–BM10), captions in `library/<ID>_caption.txt`. Videos are on the `reels` branch under `library/`.
 - Picture band with episode number "#01" and a two-part hook on the left (white line + gold line). Picture placement is set once per picture in `kit/pics.json` (used by all three series): `side` = where the hook goes (left or right), `off` = how far the picture is shifted, so the B king or main object stays fully visible and the text sits on dark space. When a new picture is added, set its entry and check the cover frame.
-- Timing (12 s): hook 0–2 s · one-sentence idea at 1.8 s · points 1-2-3 at 3.8 s, 5.1 s, 6.4 s · question 9–12 s.
+- Timing (12 s): hook from frame 1 · one-sentence idea at 1.0 s · points 1-2-3 at 1.6 s, 2.2 s, 2.8 s · question 9–12 s (set by Matthieu on 8 December 2026).
 - Same writing rules as Market Intelligence. Bitcoin Management never covers trading tools or timing: no leverage, futures, stop losses, limit orders, entry prices, cycle phases, "buy fear / sell greed", "stay invested" or performance promises. No brand or product names. It covers holding and managing: custody and backups, records, allocation limits, review routine, rules written in advance, succession, scams.
 - Caption: hook, idea + one plain sentence, the 3 points numbered, question + "Tell me in the comments.", the same "Follow for more:" block as Market Intelligence (7 lines, word for word), disclaimer, exactly 5 hashtags.
 

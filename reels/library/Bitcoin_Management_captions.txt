@@ -1,5 +1,5 @@
 ===== Bitcoin Management #01 (BM01.mp4) =====
-Not your keys, not your Bitcoin.
+Exchanges can freeze withdrawals. Who holds your keys?
 
 Whoever holds the keys controls the Bitcoin. Know who holds yours. Your Bitcoin can sit on an exchange, with you, or both. Each choice has risks. Know which one you made.
 
