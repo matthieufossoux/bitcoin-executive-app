@@ -1,10 +1,10 @@
-Self-custody in plain words.
+Self-custody in plain words: no company can freeze it.
 
 You hold your Bitcoin keys yourself, not a company. The other choice is to let a company hold it for you. Each choice has its own risks.
 
 1. You control your Bitcoin
 2. You are responsible for the backup
-3. No company can freeze it
+3. No help desk if you lose it
 
 Which word should we explain next? Tell me in the comments.
 
