@@ -58,5 +58,12 @@
   "topic": "Strategy says it bought 500 BTC (Nov 30-Dec 6) at ~$48,270 each, now ~853,000 BTC, avg cost ~$75,409, ~$24B paper loss (SEC filing 7 Dec, The Block)",
   "pic": "companies",
   "hook": "Down $24 billion. Still buying."
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "pm",
+  "topic": "Ten Bitcoin developers (incl. Pieter Wuille, Antoine Poinsot) published a first design (Delving Bitcoin, 7 Dec) for new quantum-resistant address type (SHRINCS / P-521); opt-in move, old addresses not covered, draft only. New vs 7 Dec pm consortium reel: actual design now public",
+  "pic": "technology-quantum",
+  "hook": "Bitcoin's quantum fix has a first design"
  }
 ]

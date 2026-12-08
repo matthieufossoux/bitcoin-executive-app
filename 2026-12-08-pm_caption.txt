@@ -1,0 +1,20 @@
+Bitcoin's quantum fix has a first design
+
+On Monday 7 December, ten Bitcoin developers, including Pieter Wuille, shared a design. It adds new addresses built to resist future quantum computers. Owners would move their coins there themselves. It is a draft, not an approved upgrade.
+
+What is new: last week, developers and big companies promised drafts by end of January. Today there is a first design to debate. Coins in old addresses are not covered by it, and nobody can use the new addresses yet. Upgrades like this take months of open review.
+
+Would you move your coins to a quantum-safe address? Tell me in the comments.
+
+Follow for more:
+Market Intelligence - daily
+Champion Mindset - Mondays
+Bitcoin Management - Tuesdays
+Myth or Fact - Wednesdays
+Security Check - Thursdays
+Bitcoin in plain words - Fridays.
+
+Sources: CoinDesk, Blockhead (8 December).
+Educational content. Not investment advice.
+
+#bitcoin #btc #bitcoinnews #quantum #bitcoinsecurity
