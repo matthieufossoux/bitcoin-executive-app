@@ -19,15 +19,16 @@
   "series": "CHAMPION MINDSET",
   "num": 2,
   "pic": "strategy-move",
-  "hook": "Champions focus on the process,",
-  "hook2": "not the outcome.",
-  "body": "You can't control the market. You can control your actions.",
+  "hook": "You can't control the price.",
+  "hook2": "Champions control this instead.",
+  "body": "Your actions: your plan, your rules, your habits.",
   "points": [
    "Focus on what you control",
    "Follow your plan, not emotions",
    "Get 1% better each day"
   ],
-  "q": "What can you control this week?"
+  "q": "What can you control this week?",
+  "off": 480
  },
  {
   "id": "CM03",
@@ -154,15 +155,16 @@
   "series": "BITCOIN MANAGEMENT",
   "num": 2,
   "pic": "plan-strategy",
-  "hook": "Think long term.",
-  "hook2": "Manage short term.",
+  "hook": "A plan you never review",
+  "hook2": "is just a wish.",
   "body": "A good strategy needs small, regular actions.",
   "points": [
    "Set clear long-term goals",
    "Take steps that fit your plan",
    "Review on fixed dates"
   ],
-  "q": "When did you last review your plan?"
+  "q": "When did you last review your plan?",
+  "off": 340
  },
  {
   "id": "BM03",
@@ -289,8 +291,8 @@
   "series": "MYTH OR FACT",
   "num": 1,
   "pic": "records",
-  "hook": "Bitcoin is anonymous.",
-  "hook2": "Myth.",
+  "hook": "Bitcoin is anonymous?",
+  "hook2": "Myth. Every payment is public.",
   "body": "Every Bitcoin transaction is public and stays on the record forever.",
   "points": [
    "Anyone can see every transaction",
@@ -409,13 +411,13 @@
   "series": "BITCOIN IN PLAIN WORDS",
   "num": 1,
   "pic": "custody-keys",
-  "hook": "Self-custody",
-  "hook2": "in plain words.",
+  "hook": "Self-custody in plain words:",
+  "hook2": "no company can freeze it.",
   "body": "You hold your Bitcoin keys yourself, not a company.",
   "points": [
    "You control your Bitcoin",
    "You are responsible for the backup",
-   "No company can freeze it"
+   "No help desk if you lose it"
   ],
   "q": "Which word should we explain next?"
  },

@@ -1,5 +1,5 @@
 ===== Myth or Fact #01 (MF01.mp4) =====
-Bitcoin is anonymous. Myth.
+Bitcoin is anonymous? Myth. Every payment is public.
 
 Every Bitcoin transaction is public and stays on the record forever. Bitcoin is private only in part. If you buy on an exchange, your name is linked to your coins.
 

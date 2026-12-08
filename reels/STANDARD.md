@@ -24,9 +24,22 @@ Frame 1: hook + "What happened" visible immediately (no empty intro: 75% skip ra
 - No jargon (no "leverage", "liquidation", "forced sellers", "drawdown", "ETF flows" etc.). If a technical idea is needed, say it plainly ("traders who used borrowed money had to sell").
 - One story per reel: the most important Bitcoin news of the last 24–36 hours for a long-term individual holder.
 - Facts only, verified in at least one reliable source. A reported price level may be stated as news ("Bitcoin falls under $42,000"). Never a forecast, price target, chart reading, buy/sell call or product recommendation. Bitcoin only: no other coins.
-- Hook: short, concrete, makes people stop. No clickbait that the facts do not support.
+- Hook: a viral hook (see "Viral hook" below). No clickbait that the facts do not support.
 - "Why it matters": what it means for someone with a long-term plan, in general terms, never personal advice.
 - Question: simple yes/no or short-answer question linked to the topic.
+
+## Viral hook (all series; set by Matthieu on 8 December 2026)
+The line next to the picture must make a non-follower stop scrolling in under one second. It is the most important line of the reel: Instagram ranks reels first on skip rate.
+- Use one of five patterns:
+  1. Surprising fact, ideally with a number: "Bitcoin fell almost 16% in a weekend."
+  2. Direct question to the viewer: "Support messaged you first?"
+  3. Myth flip: "Bitcoin is anonymous?" + "Myth."
+  4. Curiosity gap that the reel pays off within 3 seconds: "You can't control the price." + "Champions control this instead."
+  5. Stakes, what can go wrong: "Exchanges can freeze withdrawals."
+- Start with "Bitcoin", "You", a number or a question. Concrete words. White line about 8 words or fewer, gold line about 6 words or fewer.
+- Never a general quote that any account could post ("Champions don't wait for motivation", "Think long term"). Champion Mindset #01 with such a hook got 3 views.
+- Must be true and paid off by the text that follows. No fear bait ("Bitcoin is dead", "last chance", "before it's too late"), no price predictions, no "you are losing money", no emojis or all-caps hype. Weekly series: no brand names.
+- Write three options, then keep the one a stranger would most likely stop for.
 
 ## Picture by topic (`kit/pics/`)
 institutions · companies · regulation · mining · lightning · technology-quantum · security-hack-crash (hacks, crashes, stress) · custody-keys · records (tax, records) · time-halving · long-term-path · plan-strategy · strategy-move · decision · allocation · discipline · progress-steps · bitcoin-general.
@@ -70,7 +83,7 @@ Outputs live on the `reels` branch (last 14 days kept): morning edition `YYYY-MM
 
 ## Weekly series plan (from December 2026)
 Mon Champion Mindset · Tue Bitcoin Management · Wed Myth or Fact · Thu Security Check · Fri Bitcoin in Plain Words (all ~12:30), plus Market Intelligence at 06:00 and 18:00 every day. CBO Decision (weekend) waits for the app launch.
-- Myth or Fact: hook = the belief in white, verdict in gold ("Myth." / "Fact." / "Partly true."). Body and points = checked facts only; when a figure is used, verify it in a reliable source before release.
+- Myth or Fact: hook = the belief in white as a question, verdict in gold starting with "Myth." / "Fact." / "Partly true." plus a few words of the reason. Body and points = checked facts only; when a figure is used, verify it in a reliable source before release.
 - Security Check: one scam or mistake per reel, what to do instead. No brand or product names.
-- Bitcoin in Plain Words: one term per reel, hook = the term, gold line "in plain words." Question is always "Which word should we explain next?"
+- Bitcoin in Plain Words: one term per reel, hook = the term + "in plain words:", gold line = a short viral line about it (e.g. "Self-custody in plain words:" + "no company can freeze it."). Question is always "Which word should we explain next?"
 - Produced in monthly batches (4 per series), approved by Matthieu before posting.
