@@ -51,5 +51,12 @@
   "topic": "Bitcoin Security Consortium (BlackRock, Fidelity Digital Assets, Coinbase, Strategy, ARK, Anchorage, Block, Blockstream, Galaxy) pledges to help fund, review and test developers' post-quantum signature proposals (drafts targeted end Jan 2027); nothing changes yet",
   "pic": "institutions",
   "hook": "Big money backs Bitcoin's quantum fix"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "am",
+  "topic": "Strategy says it bought 500 BTC (Nov 30-Dec 6) at ~$48,270 each, now ~853,000 BTC, avg cost ~$75,409, ~$24B paper loss (SEC filing 7 Dec, The Block)",
+  "pic": "companies",
+  "hook": "Down $24 billion. Still buying."
  }
 ]
