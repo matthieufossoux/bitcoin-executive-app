@@ -76,8 +76,8 @@
  {
   "date": "2026-12-09",
   "slot": "pm",
-  "topic": "GameStop 10-Q (filed 8 Dec): sold ~3,858 BTC for $328.7M (~$85k each) in quarter to 31 Oct, ~864 BTC delivered to settle covered calls, holds no bitcoin; bought 4,710 BTC for $500M in 2025 (~$106k each)",
-  "pic": "companies",
-  "hook": "GameStop sold all its bitcoin"
+  "topic": "Google Quantum AI + KTH preprint (arXiv, 8 Dec): up to 13 linked future quantum computers could recover a bitcoin private key in ~21 s, enough to target unconfirmed payments; no such machines exist; consortium says no immediate threat. New vs 8 Dec pm: attack-time estimate. Replaced the GameStop reel at Matthieu's request",
+  "pic": "technology-quantum",
+  "hook": "21 seconds to crack a bitcoin key?"
  }
 ]
