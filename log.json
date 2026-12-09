@@ -79,5 +79,12 @@
   "topic": "Google Quantum AI + KTH preprint (arXiv, 8 Dec): up to 13 linked future quantum computers could recover a bitcoin private key in ~21 s, enough to target unconfirmed payments; no such machines exist; consortium says no immediate threat. New vs 8 Dec pm: attack-time estimate. Replaced the GameStop reel at Matthieu's request",
   "pic": "quantum-computer",
   "hook": "21 seconds to crack a bitcoin key?"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "pm",
+  "topic": "Extra evening reel at Matthieu's request: Fed raised rates 25 bp to 4.00-4.25% (12-0 vote, 9 Dec, 20:00 Paris); median projection 50 bp more in 2027; bitcoin slipped back under $50,000 after the decision (CoinDesk 2:02 pm ET)",
+  "pic": "institutions",
+  "hook": "US rates up. Bitcoin under $50,000."
  }
 ]
