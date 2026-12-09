@@ -65,5 +65,12 @@
   "topic": "Ten Bitcoin developers (incl. Pieter Wuille, Antoine Poinsot) published a first design (Delving Bitcoin, 7 Dec) for new quantum-resistant address type (SHRINCS / P-521); opt-in move, old addresses not covered, draft only. New vs 7 Dec pm consortium reel: actual design now public",
   "pic": "technology-quantum",
   "hook": "Bitcoin's quantum fix has a first design"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "am",
+  "topic": "SEC proposed rules (8 Dec, Atkins statement) letting US broker-dealers hold bitcoin and other non-security crypto for customers; not covered by SIPA; proposal only, 60-day comment period after Federal Register publication",
+  "pic": "regulation",
+  "hook": "Bitcoin at your stock broker?"
  }
 ]
