@@ -93,5 +93,12 @@
   "topic": "Sen. Lummis introduced the HOLD Act (9 Dec): bitcoin ETFs must keep forked coins 180 days and disclose fork policy; tied to possible split from quantum-resistance upgrade; introduced only, Lummis leaves Senate 3 Jan 2027 (The Block, Cryptopolitan)",
   "pic": "regulation",
   "hook": "Bitcoin could split in two. Then what?"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "pm",
+  "topic": "568 BTC from 2010-2011 mining payouts (worth <$10k then, ~$28M now) moved this week for first time in ~15 years to a newer (P2SH) address; none to exchanges; CoinDesk (10 Dec, Lookonchain/Arkham) calls it a security upgrade, not a sale; holder attributed by Lookonchain to Braiins, unconfirmed",
+  "pic": "custody-keys",
+  "hook": "15 years asleep. 568 bitcoin moved."
  }
 ]
