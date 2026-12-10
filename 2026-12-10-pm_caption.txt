@@ -15,8 +15,6 @@ CoinDesk calls it a security upgrade, not a sale. The owner's identity is not co
 
 🛡️ A setup made 15 years ago can still be upgraded. Wallets and backups get old too.
 
-Source: CoinDesk, 10 December 2026 (Lookonchain and Arkham data).
-
 💡 Remember: Holding for the long term also means checking your setup from time to time.
 
 💬 When did you last check your bitcoin setup? Tell us in the comments!
@@ -30,6 +28,8 @@ Source: CoinDesk, 10 December 2026 (Lookonchain and Arkham data).
 🧠 Myth or Fact – Wednesdays
 🔐 Security Check – Thursdays
 💡 Bitcoin in Plain Words – Fridays
+
+📚 Sources: CoinDesk, 10 December 2026 (Lookonchain and Arkham data).
 
 🎓 Educational content. Not investment advice.
 
