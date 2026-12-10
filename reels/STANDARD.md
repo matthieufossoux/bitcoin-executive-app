@@ -42,7 +42,7 @@ The line next to the picture must make a non-follower stop scrolling in under on
 - Write three options, then keep the one a stranger would most likely stop for.
 
 ## Picture by topic (`kit/pics/`)
-institutions · companies · regulation · mining · lightning · technology-quantum · security-hack-crash (hacks, crashes, stress) · custody-keys · records (tax, records) · bitcoin-coin (an amount of bitcoin) · time-halving · long-term-path · plan-strategy · strategy-move · decision · allocation · discipline · progress-steps · bitcoin-general.
+institutions · companies · regulation · mining · lightning · technology-quantum · quantum-computer · security-hack-crash (hacks, crashes, stress) · custody-keys · records (tax, records) · bitcoin-coin (an amount of bitcoin) · time-halving · long-term-path · plan-strategy · strategy-move · decision · allocation · discipline · progress-steps · bitcoin-general.
 Avoid using the same picture two days in a row.
 
 ## Market Intelligence carousel (trial 11–13 December 2026, both editions; set by Matthieu on 10 December 2026)
