@@ -42,8 +42,20 @@ The line next to the picture must make a non-follower stop scrolling in under on
 - Write three options, then keep the one a stranger would most likely stop for.
 
 ## Picture by topic (`kit/pics/`)
-institutions · companies · regulation · mining · lightning · technology-quantum · security-hack-crash (hacks, crashes, stress) · custody-keys · records (tax, records) · time-halving · long-term-path · plan-strategy · strategy-move · decision · allocation · discipline · progress-steps · bitcoin-general.
+institutions · companies · regulation · mining · lightning · technology-quantum · security-hack-crash (hacks, crashes, stress) · custody-keys · records (tax, records) · bitcoin-coin (an amount of bitcoin) · time-halving · long-term-path · plan-strategy · strategy-move · decision · allocation · discipline · progress-steps · bitcoin-general.
 Avoid using the same picture two days in a row.
+
+## Market Intelligence carousel (trial 11–13 December 2026, both editions; set by Matthieu on 10 December 2026)
+Reference: the GameStop carousel of 10 December 2026. During the trial, Market Intelligence is published as a 4-slide carousel instead of the reel. Template `kit/carousel.html`, renderer `node kit/render_carousel.js carousel.json out/<FILE>` → `<FILE>_1.png` … `_4.png` (1080 × 1350, Instagram 4:5) and `<FILE>_sheet.png` (contact sheet to check). The renderer shrinks the big lines to fit and refuses text that still does not fit: shorten it and render again.
+- Frame: standard header on every slide (B-king emblem, "MARKET INTELLIGENCE", gold line), slide number top right, picture from `kit/pics/` on every slide, footer "Educational content. Not investment advice.", "SWIPE →" on slides 1–3, source line on the facts slide.
+- Headlines in Anton (tall condensed capitals), body text in Poppins. Champagne gold stays the brand colour. Dark green and dark red are signals only: green = up / bought / positive, red = down / sold / negative, used as text colour on the key word or number and on tags and bars. Never as decoration, never on something that is not clearly up or down.
+- Slide 1 (stop the scroll): `tag` = "<D MON YYYY> · <SOURCE>" in capitals; `pic1` = topic picture; `hook` = the headline, about 12 words or fewer, the subject in `<g>gold</g>` and at most one outcome word in `<r>red</r>` or `<n>green</n>`.
+- Slides 2 and 3 (the facts, one per slide, in story order): `tag` (short, e.g. "The buy · 2025"), `tone` ("up", "down" or "neutral" = gold), `big` = one key number (7 characters or fewer), `unit`, `line` = about 6 words, `sub` = one or two short sentences. Optional `bars`: two figures of the same unit from the sources, e.g. [["Bought","$106,000",106000,"up"],["Sold","$85,200",85200,"down"]].
+- Slide 4 (lesson + engagement): `h1` + `h2` (the lesson, h2 in gold, about 6 words in all), `sub` (one or two sentences for someone with a long-term plan, in general terms), `q` (the question).
+- `source` = outlets and date, printed on slide 3. Allowed inline markup: `<g>`, `<r>`, `<n>`, `<b>`, `<br>`.
+- Pictures: library pictures only (`bitcoin-coin` for a slide about an amount of bitcoin). No logos, no faces, no third-party photos in automated editions (copyright). Different pictures on the four slides.
+- Same writing rules and caption standard as the reel. The caption's intro ends with "👉 Swipe.".
+- Outputs on the `reels` branch: `<FILE>_1.png` … `_4.png` + `<FILE>_caption.txt`; log.json entry gets "format": "carousel". After the trial, the reel is the default again unless Matthieu decides otherwise.
 
 ## Caption standard (all series; set by Matthieu on 10 December 2026)
 Goal: make the reader stop scrolling, understand something valuable, remember the lesson and want to share it. Tone: a knowledgeable, engaging Bitcoin educator, not a dry financial report, a technical manual or a hype influencer. Accessible to ordinary Bitcoin enthusiasts, energetic and confident without sensationalism, fact-based. Short sentences, simple English, minimal jargon, British English spelling. Plain text only (no ** or other Markdown). Emojis with a purpose, never decoration. Capitals for the headline and short section headings only, never whole paragraphs. Every caption must be useful even without watching the reel. Keep the main content efficient: the fixed footer is already long.

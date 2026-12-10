@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Market Intelligence carousel template (4 slides, 1080x1350). Reference: GameStop carousel, 10 Dec 2026. Rendered by render_carousel.js -->
+<style>
+@font-face{font-family:P;src:url(fonts/Poppins-Medium.ttf);font-weight:500}
+@font-face{font-family:P;src:url(fonts/Poppins-Bold.ttf);font-weight:700}
+@font-face{font-family:AN;src:url(fonts/Anton-Regular.ttf)}
+:root{--g:#C8AB73;--red:#8E1B1B;--grn:#1E5E36;--redT:#C0392B;--grnT:#2E9A5A}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;background:#000;color:#fff;font-family:P;position:relative;overflow:hidden}
+.s{position:absolute;inset:0;display:none}
+.bg{position:absolute;inset:0;background-repeat:no-repeat}
+.bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 30%,rgba(0,0,0,.92) 58%,#000 100%)}
+.bg.light:after{background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 40%,rgba(0,0,0,.9) 62%,#000 100%)}
+.hdr{position:absolute;top:0;left:0;right:0;height:270px;background:linear-gradient(180deg,#000 0%,#000 80%,rgba(0,0,0,0) 100%);z-index:2}
+.em{position:absolute;top:36px;left:50%;transform:translateX(-50%);width:120px;height:120px;background:url(emblem.png) center/100% no-repeat}
+.lab{position:absolute;top:168px;left:0;right:0;text-align:center;color:var(--g);font-weight:700;font-size:46px;letter-spacing:.16em;text-shadow:0 0 22px rgba(200,171,115,.35)}
+.rule{position:absolute;top:236px;left:50%;width:130px;height:3px;margin-left:-65px;background:var(--g)}
+.cnt{position:absolute;top:70px;right:64px;color:#a39a88;font-size:26px;font-weight:500;z-index:3}
+.A{font-family:AN;text-transform:uppercase;line-height:1.0;letter-spacing:.005em}
+.box{position:absolute;left:64px;right:64px;z-index:1}
+.tag{display:inline-block;font-weight:700;font-size:30px;letter-spacing:.14em;padding:10px 22px;margin-bottom:26px;text-transform:uppercase}
+.tag.gold{color:var(--g);border:2px solid var(--g)}
+.tag.up{background:var(--grn)}.tag.down{background:var(--red)}
+g,.gt{color:var(--g)} r,.rt{color:var(--redT)} n,.nt{color:var(--grnT)}
+.sub{font-size:38px;line-height:1.35;color:#ece6da;margin-top:26px}
+.sub b{color:#fff}.sub g{font-weight:700}
+.foot{position:absolute;left:64px;right:64px;bottom:40px;color:#8a8170;font-size:21px;text-align:center}
+.swipe{position:absolute;right:64px;bottom:96px;color:var(--g);font-size:28px;font-weight:700;letter-spacing:.12em}
+.bars div{display:flex;align-items:center;gap:20px;margin-top:16px;font-size:30px}
+.bars .l{flex:none;width:130px;color:#cfc8ba}.bars b{font-size:34px;white-space:nowrap}
+.q{font-weight:700;font-size:46px;line-height:1.2}
+.qa{color:var(--g);font-size:28px;margin-top:14px;letter-spacing:.06em}
+.sep{height:2px;background:#3a342a;margin:40px 0 30px}
+</style></head><body>
+<script>
+const D=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+// allowed inline markup: <g> gold, <r> red, <n> green, <b>, <br>
+const T=s=>String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/&lt;(\/?)(g|r|n|b|br)&gt;/g,'<$1$2>');
+// picture placement per picture (default: wide band under the header, subject on the right)
+const PLACE={'bitcoin-coin':['1080px auto','center 90px'],'decision':['1000px auto','180px 250px'],'security-hack-crash':['cover','75% 40%'],
+  'custody-keys':['1300px auto','-260px 230px'],'allocation':['1250px auto','-120px 230px']};
+const pic=(name,slide)=>{const f=name.includes('/')?name:'pics/'+name+'.jpg';const key=name.replace(/^.*\//,'').replace(/\.jpg$/,'');
+  if(slide===1)return `background-image:url(${f});background-size:1080px auto;background-position:center 270px`;
+  const p=PLACE[key]||['1180px auto','-60px 230px'];return `background-image:url(${f});background-size:${p[0]};background-position:${p[1]}`};
+const hdr=n=>`<div class="hdr"><div class="em"></div><div class="lab">MARKET INTELLIGENCE</div><div class="rule"></div></div><div class="cnt">${n}/4</div>`;
+const foot=(src)=>`<div class="foot">${src?'Source: '+T(src)+' · ':''}Educational content. Not investment advice.</div>`;
+const tone=t=>t==='up'?'nt':t==='down'?'rt':'gt';
+const fact=(S,n,src)=>{const bars=(S.bars||[]).length?`<div class="bars" style="margin-top:30px">${(()=>{const mx=Math.max(...S.bars.map(b=>b[2]));return S.bars.map(b=>`<div><span class="l">${T(b[0])}</span><span style="height:54px;width:${Math.round(600*b[2]/mx)}px;background:var(--${b[3]==='down'?'red':b[3]==='up'?'grn':'g'})"></span><b>${T(b[1])}</b></div>`).join('')})()}</div>`:'';
+  return `<div class="s" id="s${n}"><div class="bg" style="${pic(S.pic,n)}"></div>${hdr(n)}
+  <div class="box fit" style="bottom:${src?175:150}px"><div class="tag ${S.tone==='up'?'up':S.tone==='down'?'down':'gold'}">${T(S.tag)}</div>
+  <div class="A big" data-fs="${S.big.length>6?170:210}"><span class="${tone(S.tone)}">${T(S.big)}</span>${S.unit?' '+T(S.unit):''}</div>
+  <div class="A line" data-fs="90" style="margin-top:14px">${T(S.line)}</div>${bars}
+  ${S.sub?`<div class="sub" style="${bars?'font-size:32px':''}">${T(S.sub)}</div>`:''}</div>
+  <div class="swipe" style="bottom:${src?112:96}px">SWIPE →</div>${foot(src)}</div>`};
+document.body.insertAdjacentHTML('beforeend',
+ `<div class="s" id="s1"><div class="bg" style="${pic(D.pic1,1)}"></div>${hdr(1)}
+  <div class="box fit" style="bottom:150px"><div class="tag gold">${T(D.tag)}</div><div class="A hook" data-fs="112">${T(D.hook)}</div></div>
+  <div class="swipe">SWIPE →</div>${foot()}</div>`
+ +fact(D.s2,2,D.s2.source)+fact(D.s3,3,D.s3.source||D.source)
+ +`<div class="s" id="s4"><div class="bg light" style="${pic(D.s4.pic,4)}"></div>${hdr(4)}
+  <div class="box fit" style="bottom:130px"><div class="tag gold">WHY IT MATTERS</div>
+  <div class="A h4" data-fs="124">${T(D.s4.h1)}<br><span class="gt">${T(D.s4.h2)}</span></div>
+  <div class="sub">${T(D.s4.sub)}</div><div class="sep"></div><div class="q">${T(D.s4.q)}</div><div class="qa">Answer in the comments</div></div>
+  ${foot()}</div>`);
+// show one slide and auto-fit: shrink the Anton lines until the text block starts below the header and nothing wraps badly
+window.show=n=>{document.querySelectorAll('.s').forEach(e=>e.style.display='none');const s=document.getElementById('s'+n);s.style.display='block';
+  const A=[...s.querySelectorAll('.A[data-fs]')];let k=1,ok=false;
+  for(let i=0;i<14;i++){A.forEach(a=>a.style.fontSize=Math.round(a.dataset.fs*k)+'px');
+    const top=s.querySelector('.fit').getBoundingClientRect().top;const wide=A.some(a=>a.scrollWidth>a.clientWidth+2);
+    const minTop=n===4?520:n===1?640:300; // keep the picture's subject visible on slides 1 and 4
+    if(top>=minTop&&!wide){ok=true;break}k*=0.94}
+  return {ok,scale:+k.toFixed(2),top:Math.round(s.querySelector('.fit').getBoundingClientRect().top)}};
+</script></body></html>
