@@ -45,30 +45,41 @@ The line next to the picture must make a non-follower stop scrolling in under on
 institutions · companies · regulation · mining · lightning · technology-quantum · security-hack-crash (hacks, crashes, stress) · custody-keys · records (tax, records) · time-halving · long-term-path · plan-strategy · strategy-move · decision · allocation · discipline · progress-steps · bitcoin-general.
 Avoid using the same picture two days in a row.
 
-## Caption template (exactly 5 hashtags)
-The "Follow for more:" block is the same on every caption of every series (set by Matthieu on 7 December 2026).
+## Caption standard (all series; set by Matthieu on 10 December 2026)
+Goal: make the reader stop scrolling, understand something valuable, remember the lesson and want to share it. Tone: a knowledgeable, engaging Bitcoin educator, not a dry financial report, a technical manual or a hype influencer. Accessible to ordinary Bitcoin enthusiasts, energetic and confident without sensationalism, fact-based. Short sentences, simple English, minimal jargon, British English spelling. Plain text only (no ** or other Markdown). Emojis with a purpose, never decoration. Capitals for the headline and short section headings only, never whole paragraphs. Every caption must be useful even without watching the reel. Keep the main content efficient: the fixed footer is already long.
+
+Headline (first line, mandatory, in capitals): `<series emoji> <SERIES NAME> | <POWERFUL HOOK>`
+📰 MARKET INTELLIGENCE · 🏆 CHAMPION MINDSET · ♟️ BITCOIN MANAGEMENT · 🧠 MYTH OR FACT · 🔐 SECURITY CHECK · 💡 BITCOIN IN PLAIN WORDS.
+The hook creates curiosity, challenges a belief, highlights a risk or promises useful knowledge. Market Intelligence: the headline reflects verified news only; never turn a proposal or scenario into an actual event.
+
+Body: one or two short paragraphs on why the topic matters, then the key information, preferably as numbered points (1️⃣ 2️⃣ 3️⃣, each a short CAPITAL heading plus a short explanation; use two or four when that works better). Paragraphs of one to three short sentences. Useful emojis: ⚠️ 🔍 🛡️ 🔑 📈 📉 🎯 ✅ ❌ ₿. The body must add information, not repeat the headline. Market Intelligence: separate confirmed facts from proposals, scenarios and speculation.
+
+Closing, mandatory, in this order:
 ```
-<Hook as first line>
+💡 Remember: <one short, memorable lesson linked to the topic>
 
-<2–3 short sentences: what happened, with date and key facts>
+💬 <easy question>? Tell us in the comments!
 
-<1–2 short sentences: why it matters>
+📌 Save this post and share it with someone who <audience or situation for this topic>.
 
-<Question>? Tell me in the comments.
+🔗 Follow for more:
+📰 Market Intelligence – Daily
+🏆 Champion Mindset – Mondays
+♟️ Bitcoin Management – Tuesdays
+🧠 Myth or Fact – Wednesdays
+🔐 Security Check – Thursdays
+💡 Bitcoin in Plain Words – Fridays
 
-Follow for more:
-Market Intelligence - daily
-Champion Mindset - Mondays
-Bitcoin Management - Tuesdays
-Myth or Fact - Wednesdays
-Security Check - Thursdays
-Bitcoin in plain words - Fridays.
+📚 Sources: <outlet 1, date>, <outlet 2>.
 
-Sources: <outlet 1>, <outlet 2>.
-Educational content. Not investment advice.
+🎓 Educational content. Not investment advice.
 
-#bitcoin #btc #bitcoinnews #<topic> #<topic>
+<exactly 5 hashtags>
 ```
+The "Follow for more" block, the Sources label and the disclaimer are reproduced exactly. "📚 Sources:" is on every news caption (Market Intelligence) and wherever a fact or figure is used in the other series.
+Hashtags: exactly five, chosen for each post: broad Bitcoin discovery plus the specific topic and audience (e.g. security: #Bitcoin #CryptoScams #ScamAlert #CryptoSecurity #CryptoSafety; education: #Bitcoin #BitcoinEducation #LearnBitcoin #CryptoExplained #BitcoinForBeginners). No generic filler such as #Money or #Investing.
+Never invent dates, figures, quotes, sources or market developments; no personal buy/sell instructions, no return promises.
+Check before release: first line makes people read on · understandable by a beginner · real educational value · lively, not sensational · emojis relevant and consistent · facts accurate and qualified · full closing present · five relevant hashtags.
 
 ## Production
 `node kit/render_mi.js brief.json out/YYYY-MM-DD` → `YYYY-MM-DD.mp4`, `_cover.png`, `_beats.png`. The script refuses a hook over 3 lines or text that runs into the footer: shorten the text and render again.
@@ -79,7 +90,7 @@ Outputs live on the `reels` branch (last 14 days kept): morning edition `YYYY-MM
 - Picture band with episode number "#01" and a two-part hook on the left (white line + gold line). Picture placement is set once per picture in `kit/pics.json` (used by all three series): `side` = where the hook goes (left or right), `off` = how far the picture is shifted, so the B king or main object stays fully visible and the text sits on dark space. When a new picture is added, set its entry and check the cover frame.
 - Timing (12 s): hook from frame 1 · one-sentence idea at 1.0 s · points 1-2-3 at 1.6 s, 2.2 s, 2.8 s · question 9–12 s (set by Matthieu on 8 December 2026).
 - Same writing rules as Market Intelligence. Bitcoin Management never covers trading tools or timing: no leverage, futures, stop losses, limit orders, entry prices, cycle phases, "buy fear / sell greed", "stay invested" or performance promises. No brand or product names. It covers holding and managing: custody and backups, records, allocation limits, review routine, rules written in advance, succession, scams.
-- Caption: hook, idea + one plain sentence, the 3 points numbered, question + "Tell me in the comments.", the same "Follow for more:" block as Market Intelligence (7 lines, word for word), disclaimer, exactly 5 hashtags.
+- Caption: follows the caption standard above (series headline, short intro, the 3 points numbered, full mandatory closing).
 
 ## Weekly series plan (from December 2026)
 Mon Champion Mindset · Tue Bitcoin Management · Wed Myth or Fact · Thu Security Check · Fri Bitcoin in Plain Words (all ~12:30), plus Market Intelligence at 06:00 and 18:00 every day. CBO Decision (weekend) waits for the app launch.
