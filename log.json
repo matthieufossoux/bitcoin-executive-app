@@ -105,13 +105,13 @@
   "date": "2026-12-11",
   "slot": "am",
   "format": "carousel",
-  "topic": "Bitcoin back under $48,000: above $50,000 on Wed 9 Dec (slipped after Fed hike), ~$47,400 at 20:12 Paris Thu 10 Dec, -4.5% in a day, after US CPI and US stocks down nearly 3%; ~62% below Oct 2025 peak of ~$126,000 (CoinDesk live, Motley Fool). New vs 9 Dec pm2 Fed reel: further fall on CPI day",
+  "topic": "Galaxy Research (10 Dec, via Cointelegraph/Crypto Briefing): 604,432 BTC moved 2-10 Dec to addresses with hidden public keys after NSA's 2 Dec call to speed post-quantum migration; Binance 340,526 + Upbit 200,940 (~90%); share of supply with visible keys ~36% (29 Nov) -> ~33% (10 Dec); protection lasts only until coins are spent. Replaced the price-action carousel (BTC under $48,000) at Matthieu's request",
   "pic": [
-   "security-hack-crash",
-   "institutions",
-   "time-halving",
-   "plan-strategy"
+   "technology-quantum",
+   "companies",
+   "quantum-computer",
+   "decision"
   ],
-  "hook": "Bitcoin falls back under $48,000"
+  "hook": "600,000 bitcoin moved to safer addresses"
  }
 ]

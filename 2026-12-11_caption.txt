@@ -1,25 +1,25 @@
-📰 MARKET INTELLIGENCE | BITCOIN FALLS BACK UNDER $48,000
+📰 MARKET INTELLIGENCE | 600,000 BITCOIN JUST MOVED TO SAFER ADDRESSES
 
-On Wednesday, bitcoin traded above $50,000 again. One day later, it was back under $48,000. 📉
+Big holders are getting ready for a future risk: quantum computers. 🔍
 
-Big daily moves feel loud. This one is a good moment to look at the bigger picture. 👉 Swipe.
+In just over a week, more than 600,000 bitcoin moved to addresses that hide their public key. 👉 Swipe.
 
-1️⃣ WEDNESDAY, 9 DECEMBER
-Bitcoin traded above $50,000. It slipped after the US central bank raised interest rates.
+1️⃣ WHAT MOVED
+604,432 bitcoin between 2 and 10 December, according to Galaxy Research. Binance (340,526) and Upbit (200,940) made about 90% of it.
 
-2️⃣ THURSDAY, 10 DECEMBER
-Bitcoin was about $47,400 at 20:12 Paris time, down 4.5% in a day. New US inflation data came out, and big US stock indexes fell nearly 3%.
+2️⃣ WHY NOW
+On 2 December, the US National Security Agency urged a faster switch to quantum-safe security. The big moves followed.
 
-3️⃣ THE BIGGER PICTURE
-Bitcoin is now about 62% below its October 2025 peak of about $126,000.
+3️⃣ WHAT CHANGED
+The share of all bitcoin with a visible public key fell from about 36% (29 November) to about 33% (10 December).
 
-🎯 Prices move fast. These figures were measured on Thursday evening, Paris time.
+⚠️ No quantum computer can do this today. And a hidden key only stays hidden until the coins are spent. Lasting protection needs a Bitcoin upgrade, which developers are still designing.
 
-💡 Remember: Big days pass. A plan made in calm times is what keeps you steady.
+💡 Remember: Security is not a one-time job. Setups need checking as risks change.
 
-💬 Did you check the price more often this week? Tell us in the comments!
+💬 Do you know which address type holds your bitcoin? Tell us in the comments!
 
-📌 Save this post and share it with someone who checks the bitcoin price every hour.
+📌 Save this post and share it with someone who has held bitcoin on the same address for years.
 
 🔗 Follow for more:
 📰 Market Intelligence – Daily
@@ -29,8 +29,8 @@ Bitcoin is now about 62% below its October 2025 peak of about $126,000.
 🔐 Security Check – Thursdays
 💡 Bitcoin in Plain Words – Fridays
 
-📚 Sources: CoinDesk, 10 December 2026; The Motley Fool, 10 December 2026.
+📚 Sources: Galaxy Research via Cointelegraph and Crypto Briefing, 10 December 2026; Tech Times, 8 December 2026.
 
 🎓 Educational content. Not investment advice.
 
-#Bitcoin #BitcoinNews #BitcoinPrice #CryptoMarket #LongTermInvesting
+#Bitcoin #BitcoinNews #QuantumComputing #BitcoinSecurity #SelfCustody
