@@ -100,5 +100,18 @@
   "topic": "568 BTC from 2010-2011 mining payouts (worth <$10k then, ~$28M now) moved this week for first time in ~15 years to a newer (P2SH) address; none to exchanges; CoinDesk (10 Dec, Lookonchain/Arkham) calls it a security upgrade, not a sale; holder attributed by Lookonchain to Braiins, unconfirmed",
   "pic": "custody-keys",
   "hook": "15 years asleep. 568 bitcoin moved."
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "am",
+  "format": "carousel",
+  "topic": "Bitcoin back under $48,000: above $50,000 on Wed 9 Dec (slipped after Fed hike), ~$47,400 at 20:12 Paris Thu 10 Dec, -4.5% in a day, after US CPI and US stocks down nearly 3%; ~62% below Oct 2025 peak of ~$126,000 (CoinDesk live, Motley Fool). New vs 9 Dec pm2 Fed reel: further fall on CPI day",
+  "pic": [
+   "security-hack-crash",
+   "institutions",
+   "time-halving",
+   "plan-strategy"
+  ],
+  "hook": "Bitcoin falls back under $48,000"
  }
 ]
