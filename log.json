@@ -113,5 +113,18 @@
    "decision"
   ],
   "hook": "600,000 bitcoin moved to safer addresses"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "pm",
+  "format": "carousel",
+  "topic": "Ledger confirmed (11 Dec) a flaw in Bitcoin app versions before 2.6.0 (fixed 12 Nov): repeated Taproot (bc1p) spending could expose keys; Galaxy Research: 22 Taproot addresses emptied 1-10 Dec (1.1 BTC), ~1,211 BTC possibly exposed on ~52,000 addresses; recovery phrases and bc1q/legacy not affected (The Block, CoinCodex)",
+  "pic": [
+   "security-hack-crash",
+   "bitcoin-coin",
+   "custody-keys",
+   "discipline"
+  ],
+  "hook": "Ledger confirms a flaw. 22 bitcoin addresses emptied."
  }
 ]

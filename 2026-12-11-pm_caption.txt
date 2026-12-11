@@ -1,0 +1,36 @@
+📰 MARKET INTELLIGENCE | LEDGER CONFIRMS A FLAW. 22 BITCOIN ADDRESSES EMPTIED.
+
+Hardware wallets keep keys offline. But the app inside them still needs updates. 🔍
+
+On 11 December, Ledger confirmed a flaw in older versions of its Bitcoin app. 👉 Swipe.
+
+1️⃣ WHAT HAPPENED
+Galaxy Research found 22 Taproot (bc1p) addresses emptied between 1 and 10 December. Together they lost 1.1 BTC. Each had sent many payments, a pattern that fits the flaw.
+
+2️⃣ HOW BIG THE RISK IS
+Galaxy estimates about 1,211 BTC is possibly exposed, on about 52,000 addresses. This is an estimate, not a loss.
+
+3️⃣ WHAT LEDGER SAYS
+The flaw was closed in Bitcoin app 2.6.0, released on 12 November. Ledger says: if you sent from a Taproot address with an older app, update first, then move those funds. Recovery phrases, Native SegWit (bc1q) and older address types are not affected, nor Taproot accounts that only received bitcoin.
+
+⚠️ Only update through the official app and watch for fake "security" messages. Scammers use news like this.
+
+💡 Remember: Offline keys are strong. Outdated software is the weak spot.
+
+💬 When did you last update your wallet app? Tell us in the comments!
+
+📌 Save this post and share it with someone who keeps bitcoin on a hardware wallet.
+
+🔗 Follow for more:
+📰 Market Intelligence – Daily
+🏆 Champion Mindset – Mondays
+♟️ Bitcoin Management – Tuesdays
+🧠 Myth or Fact – Wednesdays
+🔐 Security Check – Thursdays
+💡 Bitcoin in Plain Words – Fridays
+
+📚 Sources: The Block, 11 December 2026; CoinCodex, 11 December 2026; Galaxy Research; Ledger.
+
+🎓 Educational content. Not investment advice.
+
+#Bitcoin #BitcoinNews #BitcoinSecurity #HardwareWallet #SelfCustody
