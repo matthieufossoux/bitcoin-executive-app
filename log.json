@@ -139,5 +139,18 @@
    "plan-strategy"
   ],
   "hook": "Bitcoin fell. Small holders bought at the fastest pace since 2022."
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "pm",
+  "format": "carousel",
+  "topic": "Bitcoin's 9th straight weekly loss ties the May 2022 record (9 weeks, -37%); current streak ~-46%, last week -22% (largest of the streak); Sat 12 Dec rebound to ~$47,700 (CoinDesk 8:38 am ET) from $45,000 low; Sunday close under $46,492 would make a record 10th week (CoinDesk 11-12 Dec, CoinGlass data; The Defiant via DigitalToday)",
+  "pic": [
+   "time-halving",
+   "strategy-move",
+   "long-term-path",
+   "records"
+  ],
+  "hook": "Bitcoin fell 9 weeks in a row. Sunday decides the record."
  }
 ]
