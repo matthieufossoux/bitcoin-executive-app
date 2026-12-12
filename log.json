@@ -126,5 +126,18 @@
    "discipline"
   ],
   "hook": "Ledger confirms a flaw. 22 bitcoin addresses emptied."
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "am",
+  "format": "carousel",
+  "topic": "Glassnode (11 Dec, via ChainCatcher, crypto.news, Crypto Briefing): wallets under 1 BTC added ~17,400 BTC (>$800M) in 14 days to 11 Dec, fastest pace since the FTX low; Nov 2022 same metric ~54,000 BTC (about a third now); BTC dipped under $41,000 on 5 Dec, ~$46,700 on 11 Dec",
+  "pic": [
+   "bitcoin-general",
+   "bitcoin-coin",
+   "progress-steps",
+   "plan-strategy"
+  ],
+  "hook": "Bitcoin fell. Small holders bought at the fastest pace since 2022."
  }
 ]
