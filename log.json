@@ -152,5 +152,18 @@
    "records"
   ],
   "hook": "Bitcoin fell 9 weeks in a row. Sunday decides the record."
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "am",
+  "format": "carousel",
+  "topic": "Long-dormant holder (coins untouched >10 years) lost 23.2 BTC (~$1.1M) after a malformed transfer: five outputs used 20-byte v1 witness programs where Taproot needs 32, making them spendable without a key; ~45 hours later an unnamed miner claimed all of it in block 979,794 with no fee; flagged by Alex Thorn (Galaxy Digital); holder and wallet software unnamed (CoinDesk 12 Dec; Crypto Briefing; BloomingBit)",
+  "pic": [
+   "bitcoin-coin",
+   "custody-keys",
+   "mining",
+   "discipline"
+  ],
+  "hook": "23.2 bitcoin, untouched for over 10 years. Lost in one transfer."
  }
 ]

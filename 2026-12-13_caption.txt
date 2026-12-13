@@ -1,0 +1,36 @@
+📰 MARKET INTELLIGENCE | 23.2 BITCOIN, UNTOUCHED FOR OVER 10 YEARS. LOST IN ONE TRANSFER.
+
+A long-time holder moved coins that had not moved in more than a decade. One small detail in the transfer was wrong. 🔍
+
+The coins never reached a safe address. Here is what happened. 👉 Swipe.
+
+1️⃣ THE MISTAKE
+The holder split 23.2 BTC (about $1.1 million) into five outputs. Each one used 20 bytes of data where the Taproot format needs 32. Under Bitcoin's rules, that made the coins spendable by anyone, without a key.
+
+2️⃣ THE CLAIM
+About 45 hours later, a miner included a claim in its own block and took all 23.2 BTC. The claim paid no fee. Normal nodes usually do not pass on this kind of transaction, but a miner decides what goes into its own block.
+
+3️⃣ WHAT WE DO NOT KNOW
+The holder, the miner and the wallet software used have not been named. Alex Thorn, head of research at Galaxy Digital, flagged the case.
+
+⚠️ A Bitcoin transfer cannot be reversed. There is no support line to call.
+
+💡 Remember: Storage keeps bitcoin safe. A careless transfer can lose it.
+
+💬 Do you send a small test amount before a big transfer? Tell us in the comments!
+
+📌 Save this post and share it with someone who is about to move old coins.
+
+🔗 Follow for more:
+📰 Market Intelligence – Daily
+🏆 Champion Mindset – Mondays
+♟️ Bitcoin Management – Tuesdays
+🧠 Myth or Fact – Wednesdays
+🔐 Security Check – Thursdays
+💡 Bitcoin in Plain Words – Fridays
+
+📚 Sources: CoinDesk, 12 December 2026; Crypto Briefing (via TradingView).
+
+🎓 Educational content. Not investment advice.
+
+#Bitcoin #BitcoinNews #BitcoinSecurity #SelfCustody #CryptoSafety
