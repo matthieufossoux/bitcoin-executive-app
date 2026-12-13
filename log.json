@@ -165,5 +165,18 @@
    "discipline"
   ],
   "hook": "23.2 bitcoin, untouched for over 10 years. Lost in one transfer."
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "pm",
+  "format": "carousel",
+  "topic": "US spot Bitcoin ETFs: +$570.9M net week 7-11 Dec (Mon +213.9, Tue +418.1, Wed +177.1, Thu -41.1, Fri -197.2 $M), ending a six-week outflow streak of ~$7.78B (weeks ending 30 Oct-4 Dec; worst week $1.8B); first positive week since week ending 23 Oct (The Block 12 Dec, SoSoValue; Farside $571.3M via BitcoinWorld/KuCoin 13 Dec)",
+  "pic": [
+   "companies",
+   "security-hack-crash",
+   "institutions",
+   "decision"
+  ],
+  "hook": "US Bitcoin funds: six weeks of withdrawals. Then $571M came back."
  }
 ]
