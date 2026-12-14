@@ -178,5 +178,15 @@
    "decision"
   ],
   "hook": "US Bitcoin funds: six weeks of withdrawals. Then $571M came back."
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Bitcoin ends nine-week losing streak: week opened $46,409, closed Sun 13 Dec at $47,587 (~+2.5%, CoinMarketCap via Cointelegraph 14 Dec; Bloomingbit 13 Dec); nine weeks took ~46%; ties 2022 nine-week streak (~-37%); no record 10th week (CoinDesk 11 Dec)",
+  "pic": [
+   "long-term-path"
+  ],
+  "hook": "Bitcoin fell 9 weeks in a row. Not 10."
  }
 ]
