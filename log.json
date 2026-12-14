@@ -188,5 +188,15 @@
    "long-term-path"
   ],
   "hook": "Bitcoin fell 9 weeks in a row. Not 10."
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "TRM Labs report (14 Dec): record ~$9B stolen in crypto hacks in 2026, ~3x 2025 (+210%); Binance hack (Oct 29, ~$6.36B, ~70%, attributed to North Korea) — nearly $3B recovered by Nov; stolen private keys/seed phrases ~70% of infrastructure incidents; brute-forcing a proper Bitcoin key still impractical (TRM blog; Bloomberg; Quartz 14 Dec)",
+  "pic": [
+   "security-hack-crash"
+  ],
+  "hook": "$9 billion stolen in crypto hacks. A record."
  }
 ]
