@@ -208,5 +208,15 @@
    "companies"
   ],
   "hook": "$365M raised. Only $24M bought bitcoin."
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Reserve Bank of Australia (15 Dec speech + Q&A, Christopher Kent): sold ~36 of 80 tonnes of gold from late Sept at avg US$4,140/oz, first sale since 1997; asked about crypto as a replacement: 'the answer is no' (even more volatile, less liquid; partly his personal view). BTC ~$44,044, -7.3% in 24h at 1:30 am ET 15 Dec (RBA, CoinDesk, The Block)",
+  "pic": [
+   "institutions"
+  ],
+  "hook": "36 tonnes of gold sold. Crypto? \"No.\""
  }
 ]
