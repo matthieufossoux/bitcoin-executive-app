@@ -198,5 +198,15 @@
    "security-hack-crash"
   ],
   "hook": "$9 billion stolen in crypto hacks. A record."
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Strategy SEC filing (14 Dec, week 7-13 Dec): sold 5,548,373 MSTR shares for $364.9M net; $307.2M repurchased STRC preferred shares, $23.8M bought 500 BTC at avg $47,590, $33.9M to cash; now 853,500 BTC, avg cost $75,392; no BTC sales. New vs 8 Dec am: how the share-sale money was split (SEC 8-K, Bitcoin Magazine, Decrypt, CoinDesk 14 Dec)",
+  "pic": [
+   "companies"
+  ],
+  "hook": "$365M raised. Only $24M bought bitcoin."
  }
 ]
