@@ -218,5 +218,15 @@
    "institutions"
   ],
   "hook": "36 tonnes of gold sold. Crypto? \"No.\""
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "am",
+  "format": "reel",
+  "topic": "CryptoQuant (15 Dec): bitcoin with visible public keys fell 880,000 BTC, from 7.23M (end Nov) to 6.35M (13 Dec, 31.6% of supply; Glassnode also 6.35M); Binance 506,400 BTC moved (340,500 on 6 Dec + 165,900 on 11-12 Dec), Upbit ~200,000; lesson: do not reuse addresses. New vs 11 Dec am: second Binance batch, net fall, address-reuse angle (FXStreet, TokenPost, Bloomingbit citing Bloomberg, Crypto Briefing)",
+  "pic": [
+   "custody-keys"
+  ],
+  "hook": "880,000 bitcoin got harder to attack."
  }
 ]
