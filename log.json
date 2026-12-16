@@ -228,5 +228,15 @@
    "custody-keys"
   ],
   "hook": "880,000 bitcoin got harder to attack."
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "US spot Bitcoin ETFs: +$809.3M net 7-9 Dec, then -$777.8M net over four sessions 10-15 Dec (Tue 15 Dec -$250.8M), ~$31.5M left; BTC below $43,000 on Wed 16 Dec, first time since early Dec. New vs 13 Dec pm: two more outflow days (14-15 Dec) took back almost all the inflow (The Block, CoinDesk, TokenPost/SoSoValue, Coinpaper 16 Dec)",
+  "pic": [
+   "decision"
+  ],
+  "hook": "Bitcoin funds: $809M in. $778M out."
  }
 ]
