@@ -238,5 +238,15 @@
    "decision"
   ],
   "hook": "Bitcoin funds: $809M in. $778M out."
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "am",
+  "format": "reel",
+  "topic": "K33 Research (15 Dec): 60.7% of circulating bitcoin held at a loss (last moved at a higher price), highest since 2015; above 2022 peak 55.1% and Feb 2019 60.6%, Jan 2015 peak 64.2%; BTC just below $45,000 on 15 Dec (The Block, Crypto Briefing 15 Dec)",
+  "pic": [
+   "records"
+  ],
+  "hook": "6 in 10 bitcoins now sit at a loss."
  }
 ]
