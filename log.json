@@ -248,5 +248,15 @@
    "records"
   ],
   "hook": "6 in 10 bitcoins now sit at a loss."
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "CleanSpark (press release 17 Dec): sold ~7,442 BTC since 30 Sept for ~$372M gross (~$50,000 each), more than the 7,253 BTC mined in fiscal 2026; holds ~7,543 BTC on 15 Dec vs 13,530 on 30 Sept (-44%); funds Texas data centres; put protection ~$45,000 on remaining coins (PR Newswire, Bitcoin Magazine, SEC filing Nov)",
+  "pic": [
+   "mining"
+  ],
+  "hook": "7,253 bitcoin mined. 7,442 sold."
  }
 ]
