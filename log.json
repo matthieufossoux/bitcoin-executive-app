@@ -268,5 +268,15 @@
    "allocation"
   ],
   "hook": "Bitcoin pays 0%. US bonds pay almost 5%."
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Four Bitcoin addresses dormant 10+ years moved 2,037.79 BTC (~$90.6-91.8M) 22:18 UTC Thu 17 Dec - 06:26 UTC Fri 18 Dec: 500 BTC received 24 May 2011 (worth $4,111 then, ~$23M now), 287.79 BTC May 2016, 600+650 BTC 17 Apr 2016; all received 'Notice to Owner' on-chain messages July 2025 linked to NY lawsuit (3 anonymous plaintiffs, 39,069 addresses, lost-and-found law); owners/motive unknown (The Block, CryptoPotato, BigGo, Whale Alert 18 Dec)",
+  "pic": [
+   "custody-keys"
+  ],
+  "hook": "$91M of 'lost' bitcoin just moved."
  }
 ]
