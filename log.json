@@ -258,5 +258,15 @@
    "mining"
   ],
   "hook": "7,253 bitcoin mined. 7,442 sold."
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Bloomberg (17 Dec): 10-year US Treasury yield nearing 5%, 3-month bills ~4.4%, dollar near 1-year high; bitcoin pays no interest, down ~49% in 2026 ($87,647 on 1 Jan, $44,677 CoinDesk 11:30pm EST 17 Dec); gold down ~14-15% (Bloomberg via TokenPost, IBTimes/IANS, CoinDesk)",
+  "pic": [
+   "allocation"
+  ],
+  "hook": "Bitcoin pays 0%. US bonds pay almost 5%."
  }
 ]
