@@ -278,5 +278,15 @@
    "custody-keys"
   ],
   "hook": "$91M of 'lost' bitcoin just moved."
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "am",
+  "format": "reel",
+  "topic": "CryptoQuant (18 Dec): record one-day net realized loss $9.6B on Thu 17 Dec (after $7.8B on 16 Dec); ~429,000 BTC moved by 1-18 month holders over the two days (~80% of loss, analyst YavuzAkbay); only 0.6% reached exchanges vs 9.5% in the early-Dec fall; possible reasons custody transfers, OTC, quantum address moves (CoinMarketCap, KuCoin/CryptoQuant quicktake, Archynewsy 18 Dec)",
+  "pic": [
+   "bitcoin-coin"
+  ],
+  "hook": "Record $9.6B loss. Few coins hit exchanges."
  }
 ]
