@@ -288,5 +288,15 @@
    "bitcoin-coin"
   ],
   "hook": "Record $9.6B loss. Few coins hit exchanges."
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Bitcoin rebound: low ~$43,800 Fri 18 Dec afternoon UTC (Coinbase $43,774 13-14 UTC) to above $47,000 early Sat 19 Dec (high $47,438 ~08 UTC), still ~$47,270 Sat afternoon (CoinGecko); +6% in 24h; $171.6M BTC short bets closed; US spot BTC ETFs +$12.6M Fri 18 Dec, ending six-session outflow streak of ~$1.15B (CoinDesk, CryptoTicker/SoSoValue, GNcrypto 19 Dec)",
+  "pic": [
+   "bitcoin-general"
+  ],
+  "hook": "Bitcoin jumped over $3,000 in 12 hours."
  }
 ]
