@@ -308,5 +308,15 @@
    "technology-quantum"
   ],
   "hook": "Bitcoin's quantum plan just changed."
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "OpenAI maths paper (19 Dec) claiming progress on the Birch and Swinnerton-Dyer conjecture (elliptic curves over rational numbers) revived Bitcoin security headlines; reports say it shows no way to recover Bitcoin private keys (Bitcoin uses finite-field curves); still needs validation by mathematicians; BTC slipped under $47,000 Sun 20 Dec, ~$46,236 ~11:00 UTC (crypto.news, CryptoDaily, TechFlow citing Cointelegraph, CryptoSlate 20 Dec)",
+  "pic": [
+   "custody-keys"
+  ],
+  "hook": "Can AI maths crack your Bitcoin keys?"
  }
 ]
