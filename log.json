@@ -298,5 +298,15 @@
    "bitcoin-general"
   ],
   "hook": "Bitcoin jumped over $3,000 in 12 hours."
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Bitcoin post-quantum plan revised: Pieter Wuille's 'Waystone' draft (Delving Bitcoin, 17 Dec) drops the 'tripwire' from the 7 Dec design by ten developers (could later disable P-521-only spends; wallets without SHRINCS backup risked frozen coins); SHRINCS backup now optional; still a draft, no activation date; developers aim for full BIPs by end Jan 2027; nothing changes for existing coins (TFTC 18 Dec, Altcoin Buzz 18 Dec, CryptoTicker 19 Dec)",
+  "pic": [
+   "technology-quantum"
+  ],
+  "hook": "Bitcoin's quantum plan just changed."
  }
 ]
