@@ -318,5 +318,15 @@
    "custody-keys"
   ],
   "hook": "Can AI maths crack your Bitcoin keys?"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Bitcoin weekly close: week 14-20 Dec opened ~$47,575-47,600 (prior close), ended ~$46,400 at Sunday weekly close (KuCoin $46,441.8 at 00:00 UTC 21 Dec); after nine-week losing streak ended 13 Dec (The Block), only 1 of last 11 weeks ended higher; US spot BTC ETFs -$902.4M net 14-18 Dec (Fri +$12.6M only inflow day) (The Block 14 Dec, CryptoTicker 20 Dec, BigGo Finance/Farside/CoinGlass 20 Dec, KuCoin 21 Dec)",
+  "pic": [
+   "long-term-path"
+  ],
+  "hook": "Bitcoin fell in 10 of the last 11 weeks."
  }
 ]
