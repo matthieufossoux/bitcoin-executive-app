@@ -348,5 +348,15 @@
    "time-halving"
   ],
   "hook": "Bitcoin never lost two years in a row."
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Bitmax (Kosdaq, South Korea's largest listed corporate bitcoin holder) to sell all 551.5 BTC in batches 21-31 Dec via exchanges, board approval and filing 21 Dec; expected ~25.77M USDT (~₩35B), about half of ~₩70.3B cost (~50% loss); began buying early 2025, called BTC long-term asset Oct 2025; shares +29.98% to ₩1,214 Tue 22 Dec (also new share issue) (CoinDesk, crypto.news, FinanceFeeds, gncrypto 22 Dec; Bitmax DART filing 21 Dec)",
+  "pic": [
+   "strategy-move"
+  ],
+  "hook": "A company is selling all its bitcoin."
  }
 ]
