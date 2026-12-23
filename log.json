@@ -358,5 +358,15 @@
    "strategy-move"
   ],
   "hook": "A company is selling all its bitcoin."
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Bitcoin rose ~5% in under two hours Tue 22 Dec: Coinbase $45,502 at 3:24 pm ET to over $48,000 at 4:51 pm ET, peak $48,337 at 5:05 pm ET (first $48k since 13 Dec); traders pointed to Anthropic's GitHub 'crypto-notes' (222 Claude research notes, posted 1:49 pm ET), one reviewing the 7 Dec post-quantum output design by Antoine Poinsot and nine collaborators (revised 17 Dec); Anthropic did not link notes to price; short bets closed, thin holiday trading; reports of brief move above $49,000 in Asia not used (Bitcoin Magazine, CoinDesk, investingLive 22 Dec, Investing.com 23 Dec)",
+  "pic": [
+   "quantum-computer"
+  ],
+  "hook": "Bitcoin jumped 5% in under two hours."
  }
 ]
