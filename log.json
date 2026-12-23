@@ -368,5 +368,15 @@
    "quantum-computer"
   ],
   "hook": "Bitcoin jumped 5% in under two hours."
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "China NDRC draft notice (22 Dec) would expand 2021 mining ban: production, import, transfer, sale, storage, use, repair, modification of mining machines, plus mining pools and mining software, count as mining; public comments until 21 Jan 2027; not final; exports not explicitly addressed; China ~11.7% of global hashrate, third after US and Russia (Hashrate Index Q4 estimate) (Cointelegraph, TokenPost, FinanceFeeds, Bloomingbit 23 Dec)",
+  "pic": [
+   "mining"
+  ],
+  "hook": "China may ban Bitcoin mining machines."
  }
 ]
