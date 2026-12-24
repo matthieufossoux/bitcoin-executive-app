@@ -388,5 +388,15 @@
    "institutions"
   ],
   "hook": "$2 billion left US bitcoin funds in December."
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Bitcoin up ~10% in a week: closed ~$43,989 on 16 Dec (crypto.news; The Block 'below $44,000' 16 Dec) to ~$48,500 at 8:17 am ET Thu 24 Dec (CoinDesk live blog, +2.7% 24h); briefly above $49,000 Wed 23 Dec then back near $47,000 (KuCoin; crypto.news says $49,588 on Binance, not used on screen); still down ~18% in December (CoinDesk) (CoinDesk, crypto.news, KuCoin News 24 Dec)",
+  "pic": [
+   "progress-steps"
+  ],
+  "hook": "Bitcoin rose 10% in a week."
  }
 ]
