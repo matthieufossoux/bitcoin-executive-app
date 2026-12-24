@@ -378,5 +378,15 @@
    "mining"
   ],
   "hook": "China may ban Bitcoin mining machines."
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "am",
+  "format": "reel",
+  "topic": "US spot bitcoin ETFs net outflows ~$2.0B 1-22 Dec 2026 (Farside daily sum -$2,000.5M; SoSoValue ~$2B); +$809.3M 7-9 Dec, then -$1.43B 10-22 Dec (9 sessions); outflows on 11 of 16 trading days; Tue 22 Dec -$77.3M while BTC rose ~6% to $47,580.80 (Reuters); 23 Dec data not yet published (Farside, investingLive 24 Dec, Cointelegraph 23 Dec, Briefs 23 Dec, Reuters/Business Recorder 23 Dec)",
+  "pic": [
+   "institutions"
+  ],
+  "hook": "$2 billion left US bitcoin funds in December."
  }
 ]
