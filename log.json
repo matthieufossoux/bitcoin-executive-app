@@ -408,5 +408,15 @@
    "bitcoin-coin"
   ],
   "hook": "Bitcoin's big wallets added 80,000 coins."
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "US spot bitcoin ETFs +$281.7M net inflow Thu 24 Dec (shortened session), best day since 8 Dec; FBTC +$140.8M, IBIT +$135.7M, BITB +$5.2M; 23 Dec +$19.8M; week 21-24 Dec +$7.6M after -$293.9M Mon-Tue; Dec 1-22 ~-$2.0B, Dec 1-24 -$1,699.0M (Farside; SoSoValue ~$1.7B) (Cointelegraph 25 Dec, Crypto Adventure/TalkMarkets 25 Dec). New development vs 24 Dec am outflow post",
+  "pic": [
+   "companies"
+  ],
+  "hook": "$282 million came back into bitcoin funds."
  }
 ]
