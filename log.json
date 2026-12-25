@@ -398,5 +398,15 @@
    "progress-steps"
   ],
   "hook": "Bitcoin rose 10% in a week."
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Santiment: wallets holding 10-10,000 BTC sold ~220,000 BTC in five weeks to 7 Dec (price -38%, Santiment Insights 7 Dec), then added 80,000+ BTC since 17 Dec (Santiment X post 23 Dec); only part of earlier selling; wallet shifts can reflect transfers; 13.53M BTC / 67.22% supply figures not used (do not add up vs ~20M supply); BTC ~$49,500 at 01:55 UTC 25 Dec (CMC via Seoul Economic Daily), not on screen (Santiment, Crypto Briefing 7 & 23 Dec, Crypto Economy 24 Dec, KuCoin News 23 Dec)",
+  "pic": [
+   "bitcoin-coin"
+  ],
+  "hook": "Bitcoin's big wallets added 80,000 coins."
  }
 ]
