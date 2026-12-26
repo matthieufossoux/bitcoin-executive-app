@@ -1,0 +1,32 @@
+📰 MARKET INTELLIGENCE | COINBASE WAS ROBBED ON CHRISTMAS DAY
+
+While most of the world was opening presents, attackers found a bug at one of the biggest crypto exchanges. Here is what is confirmed, and what is not.
+
+1️⃣ WHAT COINBASE CONFIRMED
+🔍 On 25 December, Coinbase said a bug in its deposit system let someone take "a small amount" of company cash. It says the bug is fixed and it is working to recover the money.
+
+2️⃣ CUSTOMERS NOT HIT
+🛡️ Coinbase says customer funds were not affected. It also says there was no access to its systems or to user accounts.
+
+3️⃣ WHAT IS NOT CONFIRMED
+⚠️ On-chain trackers saw about $80 million leave Coinbase wallets over several hours. Coinbase has not given a figure, and has not confirmed that these withdrawals were the theft.
+
+💡 Remember: even the biggest exchanges can have bugs. Know who holds your keys.
+
+💬 Do you keep your bitcoin on an exchange? Tell us in the comments!
+
+📌 Save this post and share it with someone who keeps their bitcoin on an exchange.
+
+🔗 Follow for more:
+📰 Market Intelligence – Daily
+🏆 Champion Mindset – Mondays
+♟️ Bitcoin Management – Tuesdays
+🧠 Myth or Fact – Wednesdays
+🔐 Security Check – Thursdays
+💡 Bitcoin in Plain Words – Fridays
+
+📚 Sources: Cointelegraph, 25 Dec 2026, Bitcoin.com News, 25 Dec 2026.
+
+🎓 Educational content. Not investment advice.
+
+#Bitcoin #Coinbase #CryptoSecurity #SelfCustody #BitcoinNews

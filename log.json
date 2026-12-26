@@ -418,5 +418,15 @@
    "companies"
   ],
   "hook": "$282 million came back into bitcoin funds."
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Coinbase Christmas Day exploit: deposit-processing bug let attacker take 'a small amount' of corporate cash (Coinbase Support on X ~12:10 UTC 25 Dec); no access to systems or accounts, customer funds unaffected, bug patched, pursuing recovery (CSO Jeff Lunglhofer); on-chain trackers (MLM ~$80M; Lookonchain ~$85.6M) flagged withdrawals, mostly USDC plus 115.5 cbBTC; Coinbase gave no figure and did not confirm the link; conservative ~$80M used, labelled unconfirmed (Cointelegraph 25 Dec, Bitcoin.com News 25 Dec, StockAnalysis/The Factum 25 Dec)",
+  "pic": [
+   "security-hack-crash"
+  ],
+  "hook": "Coinbase was robbed on Christmas Day."
  }
 ]
