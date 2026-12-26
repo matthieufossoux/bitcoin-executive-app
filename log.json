@@ -428,5 +428,15 @@
    "security-hack-crash"
   ],
   "hook": "Coinbase was robbed on Christmas Day."
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Bitcoin passed $50,000 on Christmas Day 25 Dec, first time since ~9-10 Dec (Bloomberg 9 Dec above $50k); Coinbase peak ~$50,681 (10:00 UTC hour, FinanceFeeds/MLQ.ai); back near $49,000 Sat 26 Dec ~12:00 UTC (TokenPost $49,193, CoinGecko $49,077); thin holiday trading; week-change figures differ across sources (3.9%-11.6%), not used; Kraken $51,340 one-venue spike not used (FinanceFeeds 26 Dec, MLQ.ai 25 Dec, TokenPost 26 Dec, World Today News/CoinGecko 26 Dec, Bloomberg 9 Dec)",
+  "pic": [
+   "bitcoin-general"
+  ],
+  "hook": "Bitcoin hit $50,000 on Christmas."
  }
 ]
