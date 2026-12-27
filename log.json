@@ -448,5 +448,15 @@
    "institutions"
   ],
   "hook": "$7 billion left bitcoin funds in 2026."
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Strategy year-to-date bitcoin holdings: ~672,497 BTC end-2025 (The Block 5 Jan 2026, Dec 29 report) to 855,000 BTC after 1,500 BTC buy ($68.3M at $45,551) announced 21 Dec (The Block 21 Dec); net ~+182,500 BTC (~27%; BigGo Finance 27 Dec review agrees 672,500->855,000); sold ~6,900 BTC Jul-Aug (Crypto Briefing 9 Dec: 6,915; BigGo 6,948; conservative 'about 6,900'); average cost $75,340 (The Block); BTC ~$49,790 at ~10:16 ET Sun 27 Dec (CoinGecko via News Today World), shown as 'near $50,000'. Saylor '$10M / 900,000 BTC' claim not used (unverified). Quiet Sunday; new angle vs am ETF outflow post: companies vs funds",
+  "pic": [
+   "companies"
+  ],
+  "hook": "182,500 bitcoin added by one firm in 2026."
  }
 ]
