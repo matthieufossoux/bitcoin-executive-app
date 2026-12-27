@@ -438,5 +438,15 @@
    "bitcoin-general"
   ],
   "hook": "Bitcoin hit $50,000 on Christmas."
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "am",
+  "format": "reel",
+  "topic": "US spot bitcoin ETFs on track for first calendar year of net outflows: 2024 +$35.25B, 2025 +$21.35B, 2026 -$7.45B through 24 Dec (Farside via Cryptonews 26 Dec; cumulative +$49.15B adds up); Bitcoin.com/Benzinga -$7.10B to 15 Dec; Bloomberg 21 Dec '$7 billion ETF exodus'; Crypto Briefing 133,491 BTC (analyst Maartunn) not used; conservative 'over $7 billion' on screen; 4 US trading days left. New angle vs 24 Dec am / 25 Dec pm December flow posts: full-year first-ever outflow",
+  "pic": [
+   "institutions"
+  ],
+  "hook": "$7 billion left bitcoin funds in 2026."
  }
 ]
