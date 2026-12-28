@@ -458,5 +458,15 @@
    "companies"
   ],
   "hook": "182,500 bitcoin added by one firm in 2026."
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Bitcoin mining difficulty -5.94% on Sun 27 Dec at block 981,792 (134.68T -> 126.67T); year started 148.26T, now -14.6% (adds up); 14 of 26 adjustments negative in 2026, record (2020: 11); risen every calendar year since 2009, next adjustment ~10 Jan so 2026 set to be first down year; hashprice record low $18.27/PH/s/day 5 Dec; some miners pivot to AI; BTC ~$49,700 at report time (The Block 27 Dec, TokenPost 27 Dec, Crypto Briefing 27 Dec, Digital Today 28 Dec). Crypto Briefing/Maartunn 9.2% annual figure not used (inconsistent with its own values). BTC ~$48,500 early 28 Dec (Odaily via KuCoin), not on screen",
+  "pic": [
+   "mining"
+  ],
+  "hook": "Bitcoin mining is 14.6% easier."
  }
 ]
