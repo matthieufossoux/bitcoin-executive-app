@@ -468,5 +468,15 @@
    "mining"
   ],
   "hook": "Bitcoin mining is 14.6% easier."
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Strategy bought no bitcoin 21-27 Dec (8-K 28 Dec): sold 4,870,765 MSTR shares for $300.0M via ATM, spent $242.6M repurchasing 2,477,886 STRC preferred shares, $57.4M to USD cash; holdings unchanged at 855,000 BTC, aggregate cost $64.42B, average $75,340 (adds up); BTC ~$48,500 Mon 28 Dec morning US time (The Block 28 Dec). Unrealized loss figure (>$23.1B, The Block) not used. Not claimed as first pause (earlier $205M STRC buyback week also skipped). New development vs 27 Dec pm Strategy year-to-date post: no purchase this week",
+  "pic": [
+   "strategy-move"
+  ],
+  "hook": "$300 million raised. Zero bitcoin bought."
  }
 ]
