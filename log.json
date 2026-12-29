@@ -478,5 +478,15 @@
    "strategy-move"
   ],
   "hook": "$300 million raised. Zero bitcoin bought."
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Mt. Gox-linked wallets moved 34,358 BTC (~$1.66B) in two transfers (24,052 + 10,306) from 04:27 UTC Mon 28 Dec (11:27 pm ET Sun) to new unlabeled addresses; first transfers since June; ~28.8 BTC left if new addresses are not Mt. Gox's (Oct holdings ~34,388); repayment deadline 31 Oct 2027 (4th extension); no trustee comment; BTC ~$48,400 Mon (Decrypt 28 Dec; 99Bitcoins 28 Dec; Arkham, mempool.space). Not claimed as sale or repayment",
+  "pic": [
+   "bitcoin-coin"
+  ],
+  "hook": "34,358 Mt. Gox bitcoin moved on Monday."
  }
 ]
