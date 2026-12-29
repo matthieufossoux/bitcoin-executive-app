@@ -488,5 +488,15 @@
    "bitcoin-coin"
   ],
   "hook": "34,358 Mt. Gox bitcoin moved on Monday."
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Kazakhstan launches first strategic (state) bitcoin mining project; part of mined BTC goes to state crypto reserve (Deputy PM Zhaslan Madiyev at government meeting Tue 29 Dec, Qazinform 12:43 29 Dec; CoinDesk 29 Dec 7:58 am EST). Terms: capped power prices, contracts up to 10 years, miners give 10% of digital assets left after electricity and transmission costs (CoinDesk, Bitbo); 90 MW capacity per October update (not on screen). Amount sent to reserve not disclosed; reserve $700M planned, ~$200M invested as of September (CoinDesk, Cointelegraph, Forklog). New topic vs am Mt. Gox post",
+  "pic": [
+   "institutions"
+  ],
+  "hook": "Bitcoin is now mined for a state reserve."
  }
 ]
