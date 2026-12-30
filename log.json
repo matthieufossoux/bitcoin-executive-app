@@ -498,5 +498,15 @@
    "institutions"
   ],
   "hook": "Bitcoin is now mined for a state reserve."
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Coinbase director Conor Grogan published (X post, ledger data on GitHub) a ledger of Satoshi's early mining, 29 Dec ~3:38 pm PT: links 1,116,702.49 BTC to Satoshi (~$53.6B at 29 Dec price), ~20,800 BTC more than common public lists (Arkham ~1.096M; Sigman list stops at block 49,973); 350 extra 2010 blocks, 349 unspent; attribution is an estimate from mining patterns, not proof of key ownership (TokenPost 29 Dec 6:55 pm EST; Bloomingbit 29 Dec; TechFlow 30 Dec 00:10 UTC; PANews 30 Dec). ~1 in 20 of 21M supply. BTC ~$48,100 late 29 Dec ET (Benzinga), not on screen. No top-tier outlet coverage found at time of writing. New topic vs 29 Dec pm Kazakhstan post",
+  "pic": [
+   "records"
+  ],
+  "hook": "20,800 more bitcoin may be Satoshi's."
  }
 ]
