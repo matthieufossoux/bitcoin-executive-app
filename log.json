@@ -508,5 +508,15 @@
    "records"
   ],
   "hook": "20,800 more bitcoin may be Satoshi's."
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Crypto hack losses hit a record ~$9.04B in 2026 across 462+ incidents (DefiLlama, through early Dec), more than triple 2025; largest single incident: exchange (Binance) hot-wallet attack 29 Oct ~$6.36B (TRM/Chainalysis), shown as ~$6.4B; DefiLlama: losses mainly from key management/infrastructure/process failures, not smart-contract bugs (The Block 30 Dec 4:01 am EST; Crypto Economy 30 Dec 15:20 UTC; Atlabyte 30 Dec). Exact 2025 figure not used (only 'more than triple'); Atlabyte 62% key-compromise share not used (single source). Brasil Bitcoin $6.7M hack not used. New topic vs am Satoshi ledger post",
+  "pic": [
+   "security-hack-crash"
+  ],
+  "hook": "$9 billion stolen from crypto in 2026."
  }
 ]
