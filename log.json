@@ -518,5 +518,15 @@
    "security-hack-crash"
   ],
   "hook": "$9 billion stolen from crypto in 2026."
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Bitcoin post-quantum upgrade: Waystone authors dropped the ban on standalone secp256k1 (Wed 30 Dec), making it 'essentially equivalent' to rival Hashstone (James O'Beirne, 19 Dec); 'rough consensus in sight' (CoinDesk 30 Dec 4:43 pm EST); draft BIPs on GitHub (Cryptopolitan 31 Dec 04:07 UTC, not on screen); no coins frozen, no activation date or mechanism agreed. Bitcoin back above $50,000 31 Dec (Bloomberg headline 31 Dec; Zhitong/Longbridge: high $51,038, ~$50,800 at 8:50 am SGT); early-Dec low below $42,000 (Bloomberg 5 Dec, $41,985) used in caption only. ZeroHedge NSA/NIST statement claims not used (unverified). New development vs 20 Dec Waystone post; new topic vs 30 Dec pm hack post",
+  "pic": [
+   "technology-quantum"
+  ],
+  "hook": "Bitcoin's two quantum plans now match."
  }
 ]
