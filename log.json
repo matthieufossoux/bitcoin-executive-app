@@ -528,5 +528,15 @@
    "technology-quantum"
   ],
   "hook": "Bitcoin's two quantum plans now match."
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Bitcoin set for first-ever back-to-back annual losses: 2025 ended ~-6% (Reuters 31 Dec 2025: >6%; CoinDesk 21 Dec 2026: 6%), 2026 down ~41.9% as of 8:08 am ET 31 Dec (~$50,858 vs $87,498 2025 close, Coinbase data via The Company Chronicle 31 Dec 8:15 am ET), shown as 'more than 40%'; CoinDesk 21 Dec: 'Bitcoin has never posted two consecutive calendar-year losses', earlier down years 2014, 2018, 2022 (Stocktwits 31 Dec 5:16 am EST corroborates ~$87,500 start, ~$51,000). Low below $41,000-42,000 in early Dec not used (sources differ: $40,782 / $41,185 / $41,985). 'Each down year followed by gain' not used (implies forecast). New topic vs am quantum post",
+  "pic": [
+   "long-term-path"
+  ],
+  "hook": "Bitcoin: two losing years in a row. A first."
  }
 ]
