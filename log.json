@@ -548,5 +548,15 @@
    "records"
   ],
   "hook": "Selling bitcoin in the US? 24% can be held back."
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "pm",
+  "format": "reel",
+  "topic": "Bitcoin starts 2027 below $50,000: rose above $51,000 on 31 Dec (crypto.news 24h range $48,948-$51,110; another crypto.news high $51,365, not used), then fell ~3% (Investing.com via Yahoo: -3.1% to $49,420.2 at 07:28 GMT 1 Jan; crypto.news $49,508 at 13:49 UTC 1 Jan). 2026 annual loss shown as 'more than 40%' (Investing.com: nearly 44%). Reason reported: US 10-year yield ended 2026 near 5.2% (crypto.news citing WSJ 5.21%; Koin Bulteni citing CoinDesk 5.20%). 'First annual close above 5% since 2001' and Fed hike odds not used. New development vs 31 Dec pm annual-loss post; new topic vs am tax post",
+  "pic": [
+   "bitcoin-general"
+  ],
+  "hook": "Bitcoin starts 2027 below $50,000."
  }
 ]
