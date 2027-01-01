@@ -538,5 +538,15 @@
    "long-term-path"
   ],
   "hook": "Bitcoin: two losing years in a row. A first."
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "am",
+  "format": "reel",
+  "topic": "US 24% federal backup withholding on crypto sale proceeds starts 1 Jan 2027 for customers without a verified W-9 (Coinbase Help Center, checked 31 Dec 2026); applies to gross proceeds, even at a loss ($10,000 sale -> $2,400 example, Crypto Briefing 31 Dec 2026 21:13 UTC); credited against federal tax; some states add withholding; IRS Notice 2025-33 (EY Tax News): 2026 sales exempt; 2027 exempt for accounts opened before 2026 with IRS TIN match. ChainCatcher/X relay not used as source. New topic vs 31 Dec pm annual-loss post (2026 close -43.6% not used)",
+  "pic": [
+   "records"
+  ],
+  "hook": "Selling bitcoin in the US? 24% can be held back."
  }
 ]
