@@ -558,5 +558,15 @@
    "bitcoin-general"
   ],
   "hook": "Bitcoin starts 2027 below $50,000."
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "am",
+  "format": "reel",
+  "topic": "Strategy year-end 2026 holdings: 855,000 BTC, aggregate cost $64.42B, avg $75,340 (SEC 8-K 28 Dec 2026, holdings as of 27 Dec); ~672,500 BTC at start of 2026 (Odaily via KuCoin 1 Jan 2027; The Block 5 Jan 2026: 673,783 after 1,286 bought 29 Dec-4 Jan); sold 6,948 BTC in five sales June-Aug 2026 mainly for preferred dividends (Investing.com 28 Oct 2026; Odaily). ~4% of 21M. Odaily gross 189,448 bought not used on screen; BTC-per-share -8.7% not used (single source); current price not used. New topic vs 1 Jan pm price post",
+  "pic": [
+   "companies"
+  ],
+  "hook": "Bitcoin's top company buyer sold too."
  }
 ]
